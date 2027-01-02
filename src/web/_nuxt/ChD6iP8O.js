@@ -1,0 +1,1 @@
+import{Ut as e,zt as t}from"./BB2Oxb_V.js";var n=n=>{let r=e=>{let t=e.target;t instanceof HTMLElement&&(t.scrollHeight<=t.clientHeight||n.value?.style.setProperty(`--oc-scroll-top`,`${t.scrollTop}px`))};e(()=>{n.value?.addEventListener(`scroll`,r,{capture:!0,passive:!0})}),t(()=>{n.value?.removeEventListener(`scroll`,r,{capture:!0})})};export{n as t};

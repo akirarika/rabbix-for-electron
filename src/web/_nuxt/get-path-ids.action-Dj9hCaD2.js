@@ -1,0 +1,1 @@
+import{A as e,K as t,_ as n,a as r,b as i,i as a,u as o}from"./milkio-DdMFs90d.js";import{i as s}from"./note-tree.state-BAJhgmun.js";const c={auth:!0},l=r({spaceId:i}),u=a({pathIds:n(e(o(i)))});function*d(e,n){let r=yield*t(()=>s(n.spaceId));return{pathIds:(yield*t(()=>r.persistence.get(`pathIds`)))??null}}export{c as Meta,l as Params,u as Results,d as handler};

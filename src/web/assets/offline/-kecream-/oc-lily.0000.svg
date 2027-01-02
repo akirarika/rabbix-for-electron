@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <symbol id="oc-lily" viewBox="0 0 24 24">
+    <defs>
+      <filter id="oc-lily-shadow" x="-60%" y="-60%" width="220%" height="220%">
+        <feGaussianBlur stdDeviation="1.1" />
+      </filter>
+      <linearGradient id="oc-lily-face" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#e4d1f1" />
+        <stop offset="0.55" stop-color="#c9a4dc" />
+        <stop offset="1" stop-color="#a87bc5" />
+      </linearGradient>
+      <linearGradient id="oc-lily-sheen" x1="0" y1="0" x2="0.35" y2="1">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.6" />
+        <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.12" />
+        <stop offset="0.62" stop-color="#ffffff" stop-opacity="0" />
+      </linearGradient>
+      <linearGradient id="oc-lily-depth" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0.72" stop-color="#4a2a58" stop-opacity="0" />
+        <stop offset="1" stop-color="#351c40" stop-opacity="0.4" />
+      </linearGradient>
+      <linearGradient id="oc-lily-petal" x1="0" y1="0" x2="0.3" y2="1">
+        <stop offset="0" stop-color="#ffffff" />
+        <stop offset="0.6" stop-color="#f2f3f7" />
+        <stop offset="1" stop-color="#dde1ea" />
+      </linearGradient>
+      <linearGradient id="oc-lily-petal-inner" x1="0" y1="0" x2="0.3" y2="1">
+        <stop offset="0" stop-color="#ffffff" />
+        <stop offset="1" stop-color="#edf1f4" />
+      </linearGradient>
+      <linearGradient id="oc-lily-anther" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffe9a8" />
+        <stop offset="0.6" stop-color="#f5c94f" />
+        <stop offset="1" stop-color="#d9a01f" />
+      </linearGradient>
+      <clipPath id="oc-lily-clip">
+        <rect x="3.5" y="5.5" width="17" height="13.5" rx="3" />
+      </clipPath>
+    </defs>
+    <g transform="rotate(30 12 12)">
+      <ellipse cx="12" cy="20.4" rx="9.5" ry="2.4" fill="rgba(0,0,0,0.3)" filter="url(#oc-lily-shadow)" />
+      <rect x="3.5" y="5.5" width="17" height="13.5" rx="3" fill="#6f2b83" transform="translate(0 1.8)" />
+      <rect x="3.5" y="5.5" width="17" height="13.5" rx="3" fill="url(#oc-lily-face)" />
+      <g clip-path="url(#oc-lily-clip)">
+        <rect x="3.5" y="5.5" width="17" height="13.5" fill="url(#oc-lily-sheen)" />
+        <rect x="3.5" y="5.5" width="17" height="13.5" fill="url(#oc-lily-depth)" />
+        <rect x="3.5" y="5.5" width="17" height="13.5" rx="3" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="0.6" />
+      </g>
+      <g transform="translate(12 12) scale(0.74)">
+        <!-- 底层 6 片白色宽圆花瓣 -->
+        <g fill="url(#oc-lily-petal)" stroke="#d8dde8" stroke-width="0.6" stroke-linejoin="round">
+          <ellipse cx="0" cy="-5" rx="4.3" ry="5.5" />
+          <ellipse cx="0" cy="-5" rx="4.3" ry="5.5" transform="rotate(60)" />
+          <ellipse cx="0" cy="-5" rx="4.3" ry="5.5" transform="rotate(120)" />
+          <ellipse cx="0" cy="-5" rx="4.3" ry="5.5" transform="rotate(180)" />
+          <ellipse cx="0" cy="-5" rx="4.3" ry="5.5" transform="rotate(240)" />
+          <ellipse cx="0" cy="-5" rx="4.3" ry="5.5" transform="rotate(300)" />
+        </g>
+        <!-- 内层 3 片更亮花瓣，增加立体层次 -->
+        <g fill="url(#oc-lily-petal-inner)" stroke="#e6eaf1" stroke-width="0.5" stroke-linejoin="round">
+          <ellipse cx="0" cy="-3.8" rx="2.9" ry="4.2" />
+          <ellipse cx="0" cy="-3.8" rx="2.9" ry="4.2" transform="rotate(120)" />
+          <ellipse cx="0" cy="-3.8" rx="2.9" ry="4.2" transform="rotate(240)" />
+        </g>
+        <!-- 黄色花蕊簇 -->
+        <circle r="2.6" fill="url(#oc-lily-anther)" stroke="#c9a227" stroke-width="0.6" />
+        <g fill="url(#oc-lily-anther)" stroke="#c9a227" stroke-width="0.4">
+          <circle cx="0" cy="-2.6" r="1" />
+          <circle cx="2.2" cy="1.3" r="1" />
+          <circle cx="-2.2" cy="1.3" r="1" />
+        </g>
+      </g>
+    </g>
+  </symbol>
+</svg>

@@ -1,0 +1,1 @@
+var e=new Map,t=new Set,n=null;function r(e){n=e;for(let n of t)t.delete(n),a(e,n)}function i(r){let i=typeof r==`string`?[r]:r;for(let r of i){let i=e.get(r);i===`pending`||i===`loading`||i===`done`||(n?(e.set(r,`loading`),a(n,r)):(e.set(r,`pending`),t.add(r)))}}async function a(t,n){try{await t(n),e.set(n,`done`)}catch{e.set(n,`failed`)}}export{r as n,i as t};

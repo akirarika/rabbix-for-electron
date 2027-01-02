@@ -1,0 +1,1 @@
+function e(e){return`https://storage-0000.kecream.cn/assets/`+e.replace(/^\/+/,``)}export{e as t};

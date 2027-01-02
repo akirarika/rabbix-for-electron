@@ -1,0 +1,1 @@
+const e=[`urgent`,`important`,`not-important`,`routine`],t=[`none`,`day`,`week`,`month`,`year`],n=[`ignore`,`holidayOnly`,`workdayOnly`],r=`10:00`,i=1440;function a(t){return typeof t==`string`&&e.includes(t)}export{n as a,t as i,r as n,e as o,a as r,i as t};

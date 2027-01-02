@@ -1,0 +1,17 @@
+import { l as String } from "./Schema-AFBGdvft.js";
+import { i as defineParams, r as defineResults } from "./milkio-BSOtZcOS.js";
+import { f as getDeviceInfo } from "./box-host-O3lhBx0s.js";
+//#region app/modules/box/host/device.action.ts
+var Meta = {};
+var Params = defineParams({});
+var Results = defineResults({
+	deviceId: String,
+	machineName: String
+});
+function* handler(context, params) {
+	return getDeviceInfo();
+}
+//#endregion
+export { Meta, Params, Results, handler };
+
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiZGV2aWNlLmFjdGlvbi1ETHp5V094OC5qcyIsIm5hbWVzIjpbXSwic291cmNlcyI6WyIuLi8uLi9hcHAvbW9kdWxlcy9ib3gvaG9zdC9kZXZpY2UuYWN0aW9uLnRzIl0sInNvdXJjZXNDb250ZW50IjpbImltcG9ydCB0eXBlIHsgTWlsa2lvTWV0YSB9IGZyb20gJy4uLy4uLy4uLy4uLy5taWxraW8vZGVjbGFyZXMudHMnO1xuaW1wb3J0IHR5cGUgeyAkY29udGV4dCB9IGZyb20gJ21pbGtpbyc7XG5pbXBvcnQgeyBTY2hlbWEsIGRlZmluZVBhcmFtcywgZGVmaW5lUmVzdWx0cywgdHlwZSBQYXJhbXNPZiB9IGZyb20gJ21pbGtpbyc7XG5pbXBvcnQgeyBnZXREZXZpY2VJbmZvIH0gZnJvbSAnLi4vLi4vLi4vdXRpbHMvYm94LWhvc3QudHMnO1xuXG5leHBvcnQgY29uc3QgTWV0YTogTWlsa2lvTWV0YSA9IHt9O1xuXG5leHBvcnQgY29uc3QgUGFyYW1zID0gZGVmaW5lUGFyYW1zKHt9KTtcblxuZXhwb3J0IGNvbnN0IFJlc3VsdHMgPSBkZWZpbmVSZXN1bHRzKHtcbiAgZGV2aWNlSWQ6IFNjaGVtYS5TdHJpbmcsXG4gIG1hY2hpbmVOYW1lOiBTY2hlbWEuU3RyaW5nLFxufSk7XG5cbmV4cG9ydCBmdW5jdGlvbiogaGFuZGxlcihjb250ZXh0OiAkY29udGV4dCwgcGFyYW1zOiBQYXJhbXNPZjx0eXBlb2YgUGFyYW1zPikge1xuICByZXR1cm4gZ2V0RGV2aWNlSW5mbygpO1xufVxuIl0sIm1hcHBpbmdzIjoiOzs7O0FBS0EsSUFBYSxPQUFtQixDQUFDO0FBRWpDLElBQWEsU0FBUyxhQUFhLENBQUMsQ0FBQztBQUVyQyxJQUFhLFVBQVUsY0FBYztDQUNuQyxVQUFVO0NBQ1YsYUFBYTtBQUNmLENBQUM7QUFFRCxVQUFpQixRQUFRLFNBQW1CLFFBQWlDO0NBQzNFLE9BQU8sY0FBYztBQUN2QiJ9

@@ -1,0 +1,1 @@
+import{Ir as e,Q as t,Yt as n,tt as r,ut as i}from"./BB2Oxb_V.js";import{t as a}from"./BDNMzG2s.js";var o={class:`oc-page-header`},s={class:`oc-page-header-title`},c=Object.assign(a(i({__name:`page-header`,props:{title:{}},setup(i){return(a,c)=>(n(),r(`div`,o,[t(`h1`,s,e(i.title),1)]))}}),[[`__scopeId`,`data-v-44cab7eb`]]),{__name:`AppOcPageHeader`});export{c as t};

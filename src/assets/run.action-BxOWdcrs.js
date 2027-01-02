@@ -1,0 +1,56 @@
+import { $ as tryPromise, U as result, l as String$1, r as Boolean, t as Any, x as optional } from "./Schema-AFBGdvft.js";
+import { i as defineParams, r as defineResults } from "./milkio-BSOtZcOS.js";
+import { n as runExtensionBackgroundJob } from "./extension-background-DQKP8Hth.js";
+//#region app/modules/extension-background/run.action.ts
+var Meta = {};
+var Params = defineParams({
+	id: String$1,
+	workId: String$1,
+	params: optional(Any)
+});
+var Results = defineResults({
+	ok: Boolean,
+	data: optional(Any),
+	error: optional(String$1)
+});
+/**
+* 执行一次扩展后台任务（由 embed 的 extension-background 任务处理器调用）。
+* 执行体是隐藏的沙箱窗口，这里只负责校验、调度与把结果折叠成 ok/error。
+*/
+function* handler(context, params) {
+	context.logger.info("端点请求参数 (extension-background/run.action.ts)", JSON.stringify({
+		id: params.id,
+		workId: params.workId
+	}));
+	const outcome = yield* tryPromise({
+		try: () => runExtensionBackgroundJob({
+			logger: context.logger,
+			id: params.id,
+			workId: params.workId,
+			params: params.params
+		}),
+		catch: (error) => error
+	}).pipe(result);
+	if (outcome._tag === "Failure") {
+		const error = outcome.failure instanceof Error ? outcome.failure.message : String(outcome.failure);
+		context.logger.error("扩展后台任务执行异常 (extension-background/run.action.ts)", JSON.stringify({
+			id: params.id,
+			workId: params.workId,
+			error
+		}));
+		return {
+			ok: false,
+			error
+		};
+	}
+	context.logger.info("端点请求结果 (extension-background/run.action.ts)", JSON.stringify({
+		id: params.id,
+		workId: params.workId,
+		ok: outcome.success.ok
+	}));
+	return outcome.success;
+}
+//#endregion
+export { Meta, Params, Results, handler };
+
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoicnVuLmFjdGlvbi1CeE9XZGNycy5qcyIsIm5hbWVzIjpbXSwic291cmNlcyI6WyIuLi8uLi9hcHAvbW9kdWxlcy9leHRlbnNpb24tYmFja2dyb3VuZC9ydW4uYWN0aW9uLnRzIl0sInNvdXJjZXNDb250ZW50IjpbImltcG9ydCB0eXBlIHsgTWlsa2lvTWV0YSB9IGZyb20gJy4uLy4uLy4uLy5taWxraW8vZGVjbGFyZXMudHMnO1xuaW1wb3J0IHR5cGUgeyAkY29udGV4dCB9IGZyb20gJ21pbGtpbyc7XG5pbXBvcnQgeyBFZmZlY3QsIFNjaGVtYSwgZGVmaW5lUmVzdWx0cywgZGVmaW5lUGFyYW1zLCB0eXBlIFBhcmFtc09mIH0gZnJvbSBcIm1pbGtpb1wiO1xuaW1wb3J0IHsgcnVuRXh0ZW5zaW9uQmFja2dyb3VuZEpvYiB9IGZyb20gJy4uLy4uL3V0aWxzL2V4dGVuc2lvbi1iYWNrZ3JvdW5kLnRzJztcblxuZXhwb3J0IGNvbnN0IE1ldGE6IE1pbGtpb01ldGEgPSB7fTtcblxuZXhwb3J0IGNvbnN0IFBhcmFtcyA9IGRlZmluZVBhcmFtcyh7XG4gICAgaWQ6IFNjaGVtYS5TdHJpbmcsXG4gICAgd29ya0lkOiBTY2hlbWEuU3RyaW5nLFxuICAgIHBhcmFtczogU2NoZW1hLm9wdGlvbmFsKFNjaGVtYS5BbnkpLFxufSk7XG5cbmV4cG9ydCBjb25zdCBSZXN1bHRzID0gZGVmaW5lUmVzdWx0cyh7XG4gICAgb2s6IFNjaGVtYS5Cb29sZWFuLFxuICAgIGRhdGE6IFNjaGVtYS5vcHRpb25hbChTY2hlbWEuQW55KSxcbiAgICBlcnJvcjogU2NoZW1hLm9wdGlvbmFsKFNjaGVtYS5TdHJpbmcpLFxufSk7XG5cbi8qKlxuICog5omn6KGM5LiA5qyh5omp5bGV5ZCO5Y+w5Lu75Yqh77yI55SxIGVtYmVkIOeahCBleHRlbnNpb24tYmFja2dyb3VuZCDku7vliqHlpITnkIblmajosIPnlKjvvInjgIJcbiAqIOaJp+ihjOS9k+aYr+makOiXj+eahOaymeeuseeql+WPo++8jOi/memHjOWPqui0n+i0o+agoemqjOOAgeiwg+W6puS4juaKiue7k+aenOaKmOWPoOaIkCBvay9lcnJvcuOAglxuICovXG5leHBvcnQgZnVuY3Rpb24qIGhhbmRsZXIoY29udGV4dDogJGNvbnRleHQsIHBhcmFtczogUGFyYW1zT2Y8dHlwZW9mIFBhcmFtcz4pIHtcbiAgY29udGV4dC5sb2dnZXIuaW5mbygn56uv54K56K+35rGC5Y+C5pWwIChleHRlbnNpb24tYmFja2dyb3VuZC9ydW4uYWN0aW9uLnRzKScsIEpTT04uc3RyaW5naWZ5KHsgaWQ6IHBhcmFtcy5pZCwgd29ya0lkOiBwYXJhbXMud29ya0lkIH0pKTtcblxuICBjb25zdCBvdXRjb21lID0geWllbGQqIEVmZmVjdC50cnlQcm9taXNlKHtcbiAgICB0cnk6ICgpID0+IHJ1bkV4dGVuc2lvbkJhY2tncm91bmRKb2IoeyBsb2dnZXI6IGNvbnRleHQubG9nZ2VyLCBpZDogcGFyYW1zLmlkLCB3b3JrSWQ6IHBhcmFtcy53b3JrSWQsIHBhcmFtczogcGFyYW1zLnBhcmFtcyB9KSxcbiAgICBjYXRjaDogKGVycm9yKSA9PiBlcnJvcixcbiAgfSkucGlwZShFZmZlY3QucmVzdWx0KTtcblxuICBpZiAob3V0Y29tZS5fdGFnID09PSAnRmFpbHVyZScpIHtcbiAgICBjb25zdCBlcnJvciA9IG91dGNvbWUuZmFpbHVyZSBpbnN0YW5jZW9mIEVycm9yID8gb3V0Y29tZS5mYWlsdXJlLm1lc3NhZ2UgOiBTdHJpbmcob3V0Y29tZS5mYWlsdXJlKTtcbiAgICBjb250ZXh0LmxvZ2dlci5lcnJvcign5omp5bGV5ZCO5Y+w5Lu75Yqh5omn6KGM5byC5bi4IChleHRlbnNpb24tYmFja2dyb3VuZC9ydW4uYWN0aW9uLnRzKScsIEpTT04uc3RyaW5naWZ5KHsgaWQ6IHBhcmFtcy5pZCwgd29ya0lkOiBwYXJhbXMud29ya0lkLCBlcnJvciB9KSk7XG4gICAgcmV0dXJuIHsgb2s6IGZhbHNlLCBlcnJvciB9O1xuICB9XG5cbiAgY29udGV4dC5sb2dnZXIuaW5mbygn56uv54K56K+35rGC57uT5p6cIChleHRlbnNpb24tYmFja2dyb3VuZC9ydW4uYWN0aW9uLnRzKScsIEpTT04uc3RyaW5naWZ5KHsgaWQ6IHBhcmFtcy5pZCwgd29ya0lkOiBwYXJhbXMud29ya0lkLCBvazogb3V0Y29tZS5zdWNjZXNzLm9rIH0pKTtcbiAgcmV0dXJuIG91dGNvbWUuc3VjY2Vzcztcbn1cbiJdLCJtYXBwaW5ncyI6Ijs7OztBQUtBLElBQWEsT0FBbUIsQ0FBQztBQUVqQyxJQUFhLFNBQVMsYUFBYTtDQUMvQixJQUFJO0NBQ0osUUFBUTtDQUNSLFFBQVEsU0FBZ0IsR0FBVTtBQUN0QyxDQUFDO0FBRUQsSUFBYSxVQUFVLGNBQWM7Q0FDakMsSUFBSTtDQUNKLE1BQU0sU0FBZ0IsR0FBVTtDQUNoQyxPQUFPLFNBQWdCLFFBQWE7QUFDeEMsQ0FBQzs7Ozs7QUFNRCxVQUFpQixRQUFRLFNBQW1CLFFBQWlDO0NBQzNFLFFBQVEsT0FBTyxLQUFLLCtDQUErQyxLQUFLLFVBQVU7RUFBRSxJQUFJLE9BQU87RUFBSSxRQUFRLE9BQU87Q0FBTyxDQUFDLENBQUM7Q0FFM0gsTUFBTSxVQUFVLE9BQU8sV0FBa0I7RUFDdkMsV0FBVywwQkFBMEI7R0FBRSxRQUFRLFFBQVE7R0FBUSxJQUFJLE9BQU87R0FBSSxRQUFRLE9BQU87R0FBUSxRQUFRLE9BQU87RUFBTyxDQUFDO0VBQzVILFFBQVEsVUFBVTtDQUNwQixDQUFDLENBQUMsQ0FBQyxLQUFLLE1BQWE7Q0FFckIsSUFBSSxRQUFRLFNBQVMsV0FBVztFQUM5QixNQUFNLFFBQVEsUUFBUSxtQkFBbUIsUUFBUSxRQUFRLFFBQVEsVUFBVSxPQUFPLFFBQVEsT0FBTztFQUNqRyxRQUFRLE9BQU8sTUFBTSxtREFBbUQsS0FBSyxVQUFVO0dBQUUsSUFBSSxPQUFPO0dBQUksUUFBUSxPQUFPO0dBQVE7RUFBTSxDQUFDLENBQUM7RUFDdkksT0FBTztHQUFFLElBQUk7R0FBTztFQUFNO0NBQzVCO0NBRUEsUUFBUSxPQUFPLEtBQUssK0NBQStDLEtBQUssVUFBVTtFQUFFLElBQUksT0FBTztFQUFJLFFBQVEsT0FBTztFQUFRLElBQUksUUFBUSxRQUFRO0NBQUcsQ0FBQyxDQUFDO0NBQ25KLE9BQU8sUUFBUTtBQUNqQiJ9

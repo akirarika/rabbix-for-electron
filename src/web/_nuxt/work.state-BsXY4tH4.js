@@ -1,0 +1,1 @@
+import{t as e}from"./akira-db-Cq1dK_Os.js";const t=e(`kecream-background-work`,{encryption:!1}),n=new Map;function r(e){let r=e??`$anonymous`,i=n.get(r);return i||(i=t(r),n.set(r,i)),i}export{r as t};

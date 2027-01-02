@@ -1,0 +1,1 @@
+import{a as e,h as t,i as n}from"./milkio-DdMFs90d.js";const r={auth:!0},i=e({}),a=n({skipped:t([!0]),reason:t([`launcher-managed`,`pwa-self-managed`])});function*o(e,t){return yield*e.call(import(`./check.action-DxMGRLym.js`),t)}export{r as Meta,i as Params,a as Results,o as handler};

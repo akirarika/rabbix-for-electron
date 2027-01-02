@@ -1,0 +1,23 @@
+import { i as Literal, l as String, r as Boolean, y as isMinLength } from "./Schema-AFBGdvft.js";
+import { i as defineParams, r as defineResults } from "./milkio-BSOtZcOS.js";
+import { l as deliverInboundSignal } from "./box-host-O3lhBx0s.js";
+//#region app/modules/box/host/signal/deliver.action.ts
+var Meta = {};
+var Params = defineParams({
+	peerId: String.check(isMinLength(1)),
+	type: Literal("offer"),
+	payload: String
+});
+var Results = defineResults({ ok: Boolean });
+function* handler(context, params) {
+	deliverInboundSignal({
+		peerId: params.peerId,
+		type: params.type,
+		payload: params.payload
+	});
+	return { ok: true };
+}
+//#endregion
+export { Meta, Params, Results, handler };
+
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiZGVsaXZlci5hY3Rpb24tQjJJN0RwblAuanMiLCJuYW1lcyI6W10sInNvdXJjZXMiOlsiLi4vLi4vYXBwL21vZHVsZXMvYm94L2hvc3Qvc2lnbmFsL2RlbGl2ZXIuYWN0aW9uLnRzIl0sInNvdXJjZXNDb250ZW50IjpbImltcG9ydCB0eXBlIHsgTWlsa2lvTWV0YSB9IGZyb20gJy4uLy4uLy4uLy4uLy4uLy5taWxraW8vZGVjbGFyZXMudHMnO1xuaW1wb3J0IHR5cGUgeyAkY29udGV4dCB9IGZyb20gJ21pbGtpbyc7XG5pbXBvcnQgeyBTY2hlbWEsIGRlZmluZVBhcmFtcywgZGVmaW5lUmVzdWx0cywgdHlwZSBQYXJhbXNPZiB9IGZyb20gJ21pbGtpbyc7XG5pbXBvcnQgeyBkZWxpdmVySW5ib3VuZFNpZ25hbCB9IGZyb20gJy4uLy4uLy4uLy4uL3V0aWxzL2JveC1ob3N0LnRzJztcblxuZXhwb3J0IGNvbnN0IE1ldGE6IE1pbGtpb01ldGEgPSB7fTtcblxuZXhwb3J0IGNvbnN0IFBhcmFtcyA9IGRlZmluZVBhcmFtcyh7XG4gIHBlZXJJZDogU2NoZW1hLlN0cmluZy5jaGVjayhTY2hlbWEuaXNNaW5MZW5ndGgoMSkpLFxuICB0eXBlOiBTY2hlbWEuTGl0ZXJhbCgnb2ZmZXInKSxcbiAgcGF5bG9hZDogU2NoZW1hLlN0cmluZyxcbn0pO1xuXG5leHBvcnQgY29uc3QgUmVzdWx0cyA9IGRlZmluZVJlc3VsdHMoeyBvazogU2NoZW1hLkJvb2xlYW4gfSk7XG5cbmV4cG9ydCBmdW5jdGlvbiogaGFuZGxlcihjb250ZXh0OiAkY29udGV4dCwgcGFyYW1zOiBQYXJhbXNPZjx0eXBlb2YgUGFyYW1zPikge1xuICBkZWxpdmVySW5ib3VuZFNpZ25hbCh7IHBlZXJJZDogcGFyYW1zLnBlZXJJZCwgdHlwZTogcGFyYW1zLnR5cGUsIHBheWxvYWQ6IHBhcmFtcy5wYXlsb2FkIH0pO1xuICByZXR1cm4geyBvazogdHJ1ZSB9O1xufVxuIl0sIm1hcHBpbmdzIjoiOzs7O0FBS0EsSUFBYSxPQUFtQixDQUFDO0FBRWpDLElBQWEsU0FBUyxhQUFhO0NBQ2pDLFFBQUEsT0FBc0IsTUFBTSxZQUFtQixDQUFDLENBQUM7Q0FDakQsTUFBTSxRQUFlLE9BQU87Q0FDNUIsU0FBUztBQUNYLENBQUM7QUFFRCxJQUFhLFVBQVUsY0FBYyxFQUFFLElBQUksUUFBZSxDQUFDO0FBRTNELFVBQWlCLFFBQVEsU0FBbUIsUUFBaUM7Q0FDM0UscUJBQXFCO0VBQUUsUUFBUSxPQUFPO0VBQVEsTUFBTSxPQUFPO0VBQU0sU0FBUyxPQUFPO0NBQVEsQ0FBQztDQUMxRixPQUFPLEVBQUUsSUFBSSxLQUFLO0FBQ3BCIn0=

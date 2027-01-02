@@ -1,0 +1,1 @@
+import"./Dn6eYzwe.js";var e=``+new URL(`avatar.Chh4CY01.png`,import.meta.url).href;export{e as default};

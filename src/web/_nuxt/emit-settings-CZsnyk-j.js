@@ -1,0 +1,1 @@
+function e(e){return{menubarMode:e.menubarMode,windowControlStyle:e.windowControlStyle,editorSidebarExpanded:e.editorSidebarExpanded,searchIndexEnabled:e.searchIndexEnabled,regionLocation:e.regionLocation,autoUpdateLocation:e.autoUpdateLocation}}export{e as t};

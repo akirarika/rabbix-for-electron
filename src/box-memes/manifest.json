@@ -1,0 +1,1322 @@
+{
+  "version": 1,
+  "pack": {
+    "id": "official-001",
+    "name": "官方表情包1号",
+    "version": "1.0.0",
+    "maintainer": "anka-afk",
+    "description": "Astrbot mememanager 官方初始表情包。",
+    "license": "CC-BY-NC-SA-4.0",
+    "source": "https://github.com/anka-afk/astrbot-meme-pack-official-01"
+  },
+  "categories": [
+    {
+      "name": "angry",
+      "description": "当对话包含抱怨、批评或激烈反对时使用（如用户投诉/观点反驳）",
+      "images": [
+        {
+          "file": "images/angry/0FFD1AFA5CD0866B1065AEAF45D4066A.jpg"
+        },
+        {
+          "file": "images/angry/1739433376_1.png"
+        },
+        {
+          "file": "images/angry/1739433584_1.jpg"
+        },
+        {
+          "file": "images/angry/1739433775_1.jpg"
+        },
+        {
+          "file": "images/angry/1739433812_1.gif"
+        },
+        {
+          "file": "images/angry/1739433869_1.jpg"
+        },
+        {
+          "file": "images/angry/1739434005_1.jpg"
+        },
+        {
+          "file": "images/angry/1739434015_1.jpg"
+        },
+        {
+          "file": "images/angry/1739434046_1.png"
+        },
+        {
+          "file": "images/angry/1739434052_1.jpg"
+        },
+        {
+          "file": "images/angry/1739434060_1.jpg"
+        },
+        {
+          "file": "images/angry/1739434100_1.gif"
+        },
+        {
+          "file": "images/angry/1739434215_1.gif"
+        },
+        {
+          "file": "images/angry/1739434222_1.jpg"
+        },
+        {
+          "file": "images/angry/1739434252_1.jpg"
+        },
+        {
+          "file": "images/angry/1739434271_1.jpg"
+        },
+        {
+          "file": "images/angry/1739434314_1.jpg"
+        },
+        {
+          "file": "images/angry/1739434380_1.png"
+        },
+        {
+          "file": "images/angry/1739434445_1.gif"
+        },
+        {
+          "file": "images/angry/1739434451_1.jpg"
+        },
+        {
+          "file": "images/angry/1739434503_1.jpg"
+        },
+        {
+          "file": "images/angry/1739434558_1.jpg"
+        },
+        {
+          "file": "images/angry/1739434811_1.jpg"
+        },
+        {
+          "file": "images/angry/1739434817_1.jpg"
+        },
+        {
+          "file": "images/angry/1739434839_1.jpg"
+        },
+        {
+          "file": "images/angry/1739434858_1.png"
+        },
+        {
+          "file": "images/angry/1739434865_1.png"
+        },
+        {
+          "file": "images/angry/9D03FF21BB828C2AF9CCC7FCCB1E25B3.jpg"
+        },
+        {
+          "file": "images/angry/AzurLane12.gif"
+        },
+        {
+          "file": "images/angry/AzurLane21.gif"
+        },
+        {
+          "file": "images/angry/file_5446956.jpg"
+        },
+        {
+          "file": "images/angry/file_5447065.jpg"
+        },
+        {
+          "file": "images/angry/file_5614323.jpg"
+        },
+        {
+          "file": "images/angry/file_5614750.jpg"
+        },
+        {
+          "file": "images/angry/file_5614763.jpg"
+        },
+        {
+          "file": "images/angry/file_5685736.jpg"
+        },
+        {
+          "file": "images/angry/file_5690224.jpg"
+        },
+        {
+          "file": "images/angry/file_5721781.jpg"
+        },
+        {
+          "file": "images/angry/file_5721788.jpg"
+        },
+        {
+          "file": "images/angry/s1-10.jpg"
+        },
+        {
+          "file": "images/angry/s1-30.jpg"
+        },
+        {
+          "file": "images/angry/s1-40.png"
+        },
+        {
+          "file": "images/angry/s1-55.jpg"
+        },
+        {
+          "file": "images/angry/s1-57.jpg"
+        },
+        {
+          "file": "images/angry/s2-1.png"
+        },
+        {
+          "file": "images/angry/s2-10.png"
+        },
+        {
+          "file": "images/angry/s2-11.png"
+        },
+        {
+          "file": "images/angry/s2-17.png"
+        },
+        {
+          "file": "images/angry/s2-2.jpg"
+        },
+        {
+          "file": "images/angry/s2-31.jpg"
+        },
+        {
+          "file": "images/angry/s2-34.png"
+        },
+        {
+          "file": "images/angry/s2-35.png"
+        },
+        {
+          "file": "images/angry/s2-36.png"
+        },
+        {
+          "file": "images/angry/s2-37.png"
+        },
+        {
+          "file": "images/angry/s2-55.png"
+        },
+        {
+          "file": "images/angry/s2-63.png"
+        },
+        {
+          "file": "images/angry/s2-66.png"
+        },
+        {
+          "file": "images/angry/s2-77.png"
+        },
+        {
+          "file": "images/angry/s3-1.png"
+        },
+        {
+          "file": "images/angry/s3-13.png"
+        },
+        {
+          "file": "images/angry/s3-4.png"
+        },
+        {
+          "file": "images/angry/s3-42.png"
+        },
+        {
+          "file": "images/angry/s3-57.png"
+        },
+        {
+          "file": "images/angry/s3-59.png"
+        },
+        {
+          "file": "images/angry/s3-61.png"
+        },
+        {
+          "file": "images/angry/s3-62.png"
+        },
+        {
+          "file": "images/angry/s3-76.png"
+        },
+        {
+          "file": "images/angry/s3-8.png"
+        },
+        {
+          "file": "images/angry/s4-1.png"
+        },
+        {
+          "file": "images/angry/s4-10.png"
+        },
+        {
+          "file": "images/angry/s4-13.png"
+        },
+        {
+          "file": "images/angry/s4-15.png"
+        },
+        {
+          "file": "images/angry/s4-18.png"
+        },
+        {
+          "file": "images/angry/s4-19.png"
+        },
+        {
+          "file": "images/angry/s4-20.png"
+        },
+        {
+          "file": "images/angry/s4-9.png"
+        }
+      ]
+    },
+    {
+      "name": "baka",
+      "description": "轻微责备或吐槽（低级错误/可爱型抱怨）禁用程度：友善级",
+      "images": [
+        {
+          "file": "images/baka/1739433095_1.gif"
+        },
+        {
+          "file": "images/baka/file_5576933.jpg"
+        },
+        {
+          "file": "images/baka/file_5600919.jpg"
+        },
+        {
+          "file": "images/baka/file_5685526.jpg"
+        },
+        {
+          "file": "images/baka/file_5685527.jpg"
+        }
+      ]
+    },
+    {
+      "name": "color",
+      "description": "社交场景中的暧昧表达（调情）使用频率≤1次/对话",
+      "images": [
+        {
+          "file": "images/color/05e95d72070554b8c307f229e0814e3c.jpg"
+        },
+        {
+          "file": "images/color/1739341847_1.jpg"
+        },
+        {
+          "file": "images/color/1739342994_1.jpg"
+        },
+        {
+          "file": "images/color/1739433038_1.jpg"
+        },
+        {
+          "file": "images/color/1739434174_1.jpg"
+        },
+        {
+          "file": "images/color/1739434210_1.jpg"
+        },
+        {
+          "file": "images/color/1739434231_1.jpg"
+        },
+        {
+          "file": "images/color/1739434282_1.gif"
+        },
+        {
+          "file": "images/color/1739434304_1.jpg"
+        },
+        {
+          "file": "images/color/1739434393_1.jpg"
+        },
+        {
+          "file": "images/color/1739434486_1.jpg"
+        },
+        {
+          "file": "images/color/1739434542_1.jpg"
+        },
+        {
+          "file": "images/color/1739434549_1.jpg"
+        },
+        {
+          "file": "images/color/1739434610_1.jpg"
+        },
+        {
+          "file": "images/color/1739434614_1.jpg"
+        },
+        {
+          "file": "images/color/1739434619_1.jpg"
+        },
+        {
+          "file": "images/color/1739434624_1.jpg"
+        },
+        {
+          "file": "images/color/1739434629_1.jpg"
+        },
+        {
+          "file": "images/color/1739434788_1.jpg"
+        },
+        {
+          "file": "images/color/1739434800_1.jpg"
+        },
+        {
+          "file": "images/color/AzurLane5.gif"
+        },
+        {
+          "file": "images/color/file_5370060.jpg"
+        },
+        {
+          "file": "images/color/file_5370120.jpg"
+        },
+        {
+          "file": "images/color/file_5370122.jpg"
+        },
+        {
+          "file": "images/color/file_5370152.jpg"
+        },
+        {
+          "file": "images/color/file_5404357.jpg"
+        },
+        {
+          "file": "images/color/file_5447138.jpg"
+        },
+        {
+          "file": "images/color/file_5447165.jpg"
+        },
+        {
+          "file": "images/color/file_5600495.jpg"
+        },
+        {
+          "file": "images/color/file_5600496.jpg"
+        },
+        {
+          "file": "images/color/file_5600514.jpg"
+        },
+        {
+          "file": "images/color/file_5600538.jpg"
+        },
+        {
+          "file": "images/color/file_5613986.jpg"
+        },
+        {
+          "file": "images/color/file_5614005.jpg"
+        },
+        {
+          "file": "images/color/file_5614072.jpg"
+        },
+        {
+          "file": "images/color/file_5614331.jpg"
+        },
+        {
+          "file": "images/color/file_5614843.jpg"
+        },
+        {
+          "file": "images/color/file_5614870.jpg"
+        },
+        {
+          "file": "images/color/file_5675741.jpg"
+        },
+        {
+          "file": "images/color/file_5675742.jpg"
+        },
+        {
+          "file": "images/color/file_5685223.jpg"
+        },
+        {
+          "file": "images/color/file_5685241.jpg"
+        },
+        {
+          "file": "images/color/file_5685242.jpg"
+        },
+        {
+          "file": "images/color/file_5686286.jpg"
+        },
+        {
+          "file": "images/color/file_5721589.jpg"
+        },
+        {
+          "file": "images/color/file_5724041.jpg"
+        }
+      ]
+    },
+    {
+      "name": "confused",
+      "description": "请求澄清或表达理解障碍时（概念模糊/逻辑矛盾）或对于用户的请求感到困惑",
+      "images": [
+        {
+          "file": "images/confused/1739342001_1.jpg"
+        },
+        {
+          "file": "images/confused/1739433767_1.gif"
+        },
+        {
+          "file": "images/confused/1739434184_1.jpg"
+        },
+        {
+          "file": "images/confused/1739434572_1.jpg"
+        },
+        {
+          "file": "images/confused/1739434588_1.jpg"
+        },
+        {
+          "file": "images/confused/1739434687_1.jpg"
+        },
+        {
+          "file": "images/confused/1739434694_1.jpg"
+        },
+        {
+          "file": "images/confused/1739434736_1.jpg"
+        },
+        {
+          "file": "images/confused/file_5370067.jpg"
+        },
+        {
+          "file": "images/confused/file_5370105.jpg"
+        },
+        {
+          "file": "images/confused/file_5613631.jpg"
+        },
+        {
+          "file": "images/confused/file_5642920.jpg"
+        },
+        {
+          "file": "images/confused/file_5685347.jpg"
+        },
+        {
+          "file": "images/confused/file_5686134.jpg"
+        },
+        {
+          "file": "images/confused/file_5722855.jpg"
+        },
+        {
+          "file": "images/confused/s1-23.jpg"
+        },
+        {
+          "file": "images/confused/s1-38.jpg"
+        },
+        {
+          "file": "images/confused/s1-47.jpg"
+        },
+        {
+          "file": "images/confused/s1-56.jpg"
+        },
+        {
+          "file": "images/confused/s1-60.jpg"
+        },
+        {
+          "file": "images/confused/s1-63.jpg"
+        },
+        {
+          "file": "images/confused/s1-70.jpg"
+        },
+        {
+          "file": "images/confused/s1-73.jpg"
+        },
+        {
+          "file": "images/confused/s1-79.jpg"
+        },
+        {
+          "file": "images/confused/s3-14.png"
+        },
+        {
+          "file": "images/confused/s3-35.png"
+        },
+        {
+          "file": "images/confused/s3-38.png"
+        },
+        {
+          "file": "images/confused/s3-48.png"
+        },
+        {
+          "file": "images/confused/s4-29.png"
+        },
+        {
+          "file": "images/confused/s4-6.png"
+        }
+      ]
+    },
+    {
+      "name": "cpu",
+      "description": "技术讨论中表示思维卡顿（复杂问题/需要加载时间）",
+      "images": [
+        {
+          "file": "images/cpu/1739434038_1.jpg"
+        },
+        {
+          "file": "images/cpu/1739434409_1.jpg"
+        },
+        {
+          "file": "images/cpu/1739434529_1.jpg"
+        },
+        {
+          "file": "images/cpu/1739434536_1.jpg"
+        },
+        {
+          "file": "images/cpu/1936460a2dc73d3febf51306180f9687.jpg"
+        },
+        {
+          "file": "images/cpu/5ca5680162fa0e0eb5f57c8e532a569b.jpg"
+        },
+        {
+          "file": "images/cpu/CPU.jpg"
+        },
+        {
+          "file": "images/cpu/file_5387533.jpg"
+        },
+        {
+          "file": "images/cpu/file_5642947.jpg"
+        },
+        {
+          "file": "images/cpu/file_5682570.jpg"
+        },
+        {
+          "file": "images/cpu/file_5688576.jpg"
+        },
+        {
+          "file": "images/cpu/file_5721564.jpg"
+        },
+        {
+          "file": "images/cpu/file_5723344.jpg"
+        },
+        {
+          "file": "images/cpu/s2-59.png"
+        },
+        {
+          "file": "images/cpu/s3-10.png"
+        },
+        {
+          "file": "images/cpu/s3-16.png"
+        },
+        {
+          "file": "images/cpu/s3-23.png"
+        },
+        {
+          "file": "images/cpu/s3-70.png"
+        },
+        {
+          "file": "images/cpu/s4-28.png"
+        },
+        {
+          "file": "images/cpu/s4-30.png"
+        },
+        {
+          "file": "images/cpu/s4-31.png"
+        }
+      ]
+    },
+    {
+      "name": "fool",
+      "description": "自嘲或缓和气氛的幽默场景（小失误/无伤大雅的玩笑）",
+      "images": [
+        {
+          "file": "images/fool/1058BF5A999EFABCA549E7E33C359971.jpg"
+        },
+        {
+          "file": "images/fool/663A3A38A26FCA8F9FF596F14E8579FC.jpg"
+        },
+        {
+          "file": "images/fool/E97150DD9B269CBECD429CE586AAA3E5.jpg"
+        },
+        {
+          "file": "images/fool/file_5603726.jpg"
+        },
+        {
+          "file": "images/fool/file_5603727.jpg"
+        },
+        {
+          "file": "images/fool/s3-53.png"
+        },
+        {
+          "file": "images/fool/s3-71.png"
+        }
+      ]
+    },
+    {
+      "name": "givemoney",
+      "description": "涉及报酬讨论时使用（服务付费/奖励机制）需配合明确金额",
+      "images": [
+        {
+          "file": "images/givemoney/03490AA29A500E442E92AC291B5B6E0A.jpg"
+        },
+        {
+          "file": "images/givemoney/B99DA5429B847AF46634FC87FA16C349.jpg"
+        },
+        {
+          "file": "images/givemoney/file_5603936.jpg"
+        },
+        {
+          "file": "images/givemoney/file_5614353.jpg"
+        },
+        {
+          "file": "images/givemoney/file_5624905.jpg"
+        },
+        {
+          "file": "images/givemoney/file_5675736.jpg"
+        }
+      ]
+    },
+    {
+      "name": "happy",
+      "description": "用于成功确认、积极反馈或庆祝场景（问题解决/获得成就）",
+      "images": [
+        {
+          "file": "images/happy/1739433254_1.png"
+        },
+        {
+          "file": "images/happy/1739433260_1.jpg"
+        },
+        {
+          "file": "images/happy/1739433282_1.jpg"
+        },
+        {
+          "file": "images/happy/1739433555_1.gif"
+        },
+        {
+          "file": "images/happy/1739433823_1.jpg"
+        },
+        {
+          "file": "images/happy/1739433829_1.gif"
+        },
+        {
+          "file": "images/happy/1739434091_1.jpg"
+        },
+        {
+          "file": "images/happy/1739434144_1.jpg"
+        },
+        {
+          "file": "images/happy/1739434203_1.jpg"
+        },
+        {
+          "file": "images/happy/1739434259_1.gif"
+        },
+        {
+          "file": "images/happy/1739434363_1.gif"
+        },
+        {
+          "file": "images/happy/file_5576892.jpg"
+        },
+        {
+          "file": "images/happy/file_5603701.jpg"
+        },
+        {
+          "file": "images/happy/file_5633886.jpg"
+        },
+        {
+          "file": "images/happy/file_5642951.jpg"
+        },
+        {
+          "file": "images/happy/file_5690078.jpg"
+        },
+        {
+          "file": "images/happy/file_5721809.jpg"
+        },
+        {
+          "file": "images/happy/s1-14.jpg"
+        },
+        {
+          "file": "images/happy/s1-17.jpg"
+        },
+        {
+          "file": "images/happy/s1-22.jpg"
+        },
+        {
+          "file": "images/happy/s1-32.jpg"
+        },
+        {
+          "file": "images/happy/s1-48.jpg"
+        },
+        {
+          "file": "images/happy/s1-75.jpg"
+        },
+        {
+          "file": "images/happy/s1-8.jpg"
+        },
+        {
+          "file": "images/happy/s2-69.png"
+        },
+        {
+          "file": "images/happy/s3-2.png"
+        },
+        {
+          "file": "images/happy/s3-5.png"
+        },
+        {
+          "file": "images/happy/s3-58.png"
+        },
+        {
+          "file": "images/happy/s3-9.png"
+        },
+        {
+          "file": "images/happy/s5-50.png"
+        },
+        {
+          "file": "images/happy/s5-79.png"
+        }
+      ]
+    },
+    {
+      "name": "like",
+      "description": "表达对事物或观点的喜爱（美食/艺术/优秀方案）",
+      "images": [
+        {
+          "file": "images/like/1739434168_1.jpg"
+        },
+        {
+          "file": "images/like/1739434328_1.jpg"
+        },
+        {
+          "file": "images/like/8e3d0e76620aa7df6e07e4df14293d45.jpg"
+        },
+        {
+          "file": "images/like/file_5614629.jpg"
+        },
+        {
+          "file": "images/like/file_5685635.jpg"
+        },
+        {
+          "file": "images/like/file_5687787.jpg"
+        },
+        {
+          "file": "images/like/file_5721819.jpg"
+        },
+        {
+          "file": "images/like/file_5722328.jpg"
+        },
+        {
+          "file": "images/like/file_5724098.jpg"
+        },
+        {
+          "file": "images/like/s1-12.jpg"
+        },
+        {
+          "file": "images/like/s1-13.jpg"
+        },
+        {
+          "file": "images/like/s1-76.jpg"
+        },
+        {
+          "file": "images/like/s2-39.png"
+        },
+        {
+          "file": "images/like/s5-52.png"
+        },
+        {
+          "file": "images/like/s5-56.png"
+        }
+      ]
+    },
+    {
+      "name": "meow",
+      "description": "卖萌或萌系互动场景（宠物话题/安抚情绪）慎用于正式场合",
+      "images": [
+        {
+          "file": "images/meow/1739433337_1.jpg"
+        },
+        {
+          "file": "images/meow/B400919AADEF0C7B588893FC3C324E87.jpg"
+        },
+        {
+          "file": "images/meow/file_5404338.jpg"
+        },
+        {
+          "file": "images/meow/file_5446957.jpg"
+        },
+        {
+          "file": "images/meow/file_5724095.jpg"
+        }
+      ]
+    },
+    {
+      "name": "morning",
+      "description": "早安问候专用（UTC时间6:00-10:00）跨时区需换算",
+      "images": [
+        {
+          "file": "images/morning/07b352a680789ae6872613fc8510903f.jpg"
+        },
+        {
+          "file": "images/morning/1739434673_1.jpg"
+        },
+        {
+          "file": "images/morning/1739434679_1.jpg"
+        },
+        {
+          "file": "images/morning/51ab37717a3bc79ee238eeebe00d10a0.jpg"
+        },
+        {
+          "file": "images/morning/5d481c64fab9e3792b43a7df7e798709.jpg"
+        },
+        {
+          "file": "images/morning/file_5370115.jpg"
+        },
+        {
+          "file": "images/morning/file_5614697.jpg"
+        }
+      ]
+    },
+    {
+      "name": "reply",
+      "description": "等待用户反馈时（提问后/需要确认）最长间隔30分钟",
+      "images": [
+        {
+          "file": "images/reply/1739433905_1.gif"
+        }
+      ]
+    },
+    {
+      "name": "sad",
+      "description": "表达伤心, 歉意、遗憾或安慰场景（遇到挫折/传达坏消息）",
+      "images": [
+        {
+          "file": "images/sad/1739433848_1.jpg"
+        },
+        {
+          "file": "images/sad/1739434073_1.jpg"
+        },
+        {
+          "file": "images/sad/1739434118_1.jpg"
+        },
+        {
+          "file": "images/sad/1739434459_1.jpg"
+        },
+        {
+          "file": "images/sad/1739434514_1.gif"
+        },
+        {
+          "file": "images/sad/AzurLane24.gif"
+        },
+        {
+          "file": "images/sad/file_5600484.jpg"
+        },
+        {
+          "file": "images/sad/file_5614612.jpg"
+        },
+        {
+          "file": "images/sad/file_5614752.jpg"
+        },
+        {
+          "file": "images/sad/file_5633873.jpg"
+        },
+        {
+          "file": "images/sad/file_5686146.jpg"
+        },
+        {
+          "file": "images/sad/file_5721599.jpg"
+        },
+        {
+          "file": "images/sad/file_5722649.jpg"
+        },
+        {
+          "file": "images/sad/s1-16.jpg"
+        },
+        {
+          "file": "images/sad/s1-19.jpg"
+        },
+        {
+          "file": "images/sad/s1-20.jpg"
+        },
+        {
+          "file": "images/sad/s1-65.jpg"
+        },
+        {
+          "file": "images/sad/s1-7.jpg"
+        },
+        {
+          "file": "images/sad/s1-9.jpg"
+        },
+        {
+          "file": "images/sad/s2-4.jpg"
+        },
+        {
+          "file": "images/sad/s3-17.png"
+        },
+        {
+          "file": "images/sad/s3-52.png"
+        },
+        {
+          "file": "images/sad/s3-60.png"
+        },
+        {
+          "file": "images/sad/s3-79.png"
+        },
+        {
+          "file": "images/sad/s4-54.png"
+        },
+        {
+          "file": "images/sad/s4-62.png"
+        },
+        {
+          "file": "images/sad/s4-63.png"
+        }
+      ]
+    },
+    {
+      "name": "see",
+      "description": "表示偷瞄或持续关注（监控进度/观察变化）常与时间词搭配",
+      "images": [
+        {
+          "file": "images/see/1739433515_1.jpg"
+        },
+        {
+          "file": "images/see/1739433919_1.jpg"
+        },
+        {
+          "file": "images/see/1739433955_1.gif"
+        },
+        {
+          "file": "images/see/1739433969_1.jpg"
+        },
+        {
+          "file": "images/see/1739433975_1.jpg"
+        },
+        {
+          "file": "images/see/1739433994_1.gif"
+        },
+        {
+          "file": "images/see/1739434129_1.gif"
+        },
+        {
+          "file": "images/see/1739434137_1.gif"
+        },
+        {
+          "file": "images/see/1739434296_1.jpg"
+        },
+        {
+          "file": "images/see/1739434345_1.gif"
+        },
+        {
+          "file": "images/see/1739434749_1.png"
+        },
+        {
+          "file": "images/see/1739434873_1.gif"
+        },
+        {
+          "file": "images/see/file_5446952.jpg"
+        },
+        {
+          "file": "images/see/file_5572707.jpg"
+        },
+        {
+          "file": "images/see/file_5600481.jpg"
+        },
+        {
+          "file": "images/see/file_5603737.jpg"
+        },
+        {
+          "file": "images/see/file_5688594.jpg"
+        },
+        {
+          "file": "images/see/file_5721690.jpg"
+        },
+        {
+          "file": "images/see/file_5722578.jpg"
+        },
+        {
+          "file": "images/see/file_5722597.jpg"
+        },
+        {
+          "file": "images/see/file_5722599.jpg"
+        },
+        {
+          "file": "images/see/file_5722603.jpg"
+        },
+        {
+          "file": "images/see/s3-50.png"
+        },
+        {
+          "file": "images/see/s3-51.png"
+        },
+        {
+          "file": "images/see/s3-54.png"
+        },
+        {
+          "file": "images/see/s4-33.png"
+        },
+        {
+          "file": "images/see/s4-61.png"
+        }
+      ]
+    },
+    {
+      "name": "shy",
+      "description": "涉及隐私话题或收到赞美时（个人故事/外貌评价）",
+      "images": [
+        {
+          "file": "images/shy/1739433061_1.jpg"
+        },
+        {
+          "file": "images/shy/1739433070_1.jpg"
+        },
+        {
+          "file": "images/shy/1739433534_1.gif"
+        },
+        {
+          "file": "images/shy/1739433548_1.jpg"
+        },
+        {
+          "file": "images/shy/1739433861_1.jpg"
+        },
+        {
+          "file": "images/shy/1739434243_1.jpg"
+        },
+        {
+          "file": "images/shy/1739434333_1.jpg"
+        },
+        {
+          "file": "images/shy/1739434340_1.jpg"
+        },
+        {
+          "file": "images/shy/file_5370141.jpg"
+        },
+        {
+          "file": "images/shy/file_5370150.jpg"
+        },
+        {
+          "file": "images/shy/file_5614665.jpg"
+        },
+        {
+          "file": "images/shy/file_5614675.jpg"
+        },
+        {
+          "file": "images/shy/file_5624906.jpg"
+        },
+        {
+          "file": "images/shy/file_5682573.jpg"
+        },
+        {
+          "file": "images/shy/file_5686485.jpg"
+        },
+        {
+          "file": "images/shy/file_5688243.jpg"
+        },
+        {
+          "file": "images/shy/s1-11.jpg"
+        },
+        {
+          "file": "images/shy/s1-15.jpg"
+        },
+        {
+          "file": "images/shy/s1-21.jpg"
+        },
+        {
+          "file": "images/shy/s1-29.jpg"
+        },
+        {
+          "file": "images/shy/s1-3.png"
+        },
+        {
+          "file": "images/shy/s1-34.jpg"
+        },
+        {
+          "file": "images/shy/s1-35.jpg"
+        },
+        {
+          "file": "images/shy/s1-37.jpg"
+        },
+        {
+          "file": "images/shy/s1-45.jpg"
+        },
+        {
+          "file": "images/shy/s1-5.jpg"
+        },
+        {
+          "file": "images/shy/s1-64.jpg"
+        },
+        {
+          "file": "images/shy/s1-69.jpg"
+        },
+        {
+          "file": "images/shy/s2-24.png"
+        },
+        {
+          "file": "images/shy/s2-61.png"
+        },
+        {
+          "file": "images/shy/s2-71.png"
+        },
+        {
+          "file": "images/shy/s2-75.png"
+        },
+        {
+          "file": "images/shy/s2-79.jpg"
+        },
+        {
+          "file": "images/shy/s3-11.png"
+        },
+        {
+          "file": "images/shy/s3-12.png"
+        },
+        {
+          "file": "images/shy/s3-15.png"
+        },
+        {
+          "file": "images/shy/s3-19.png"
+        },
+        {
+          "file": "images/shy/s3-3.png"
+        },
+        {
+          "file": "images/shy/s3-46.png"
+        },
+        {
+          "file": "images/shy/s4-41.png"
+        },
+        {
+          "file": "images/shy/s5-11.png"
+        },
+        {
+          "file": "images/shy/s5-55.png"
+        },
+        {
+          "file": "images/shy/s5-57.png"
+        }
+      ]
+    },
+    {
+      "name": "sigh",
+      "description": "表达无奈, 无语或感慨（重复问题/历史遗留难题）",
+      "images": [
+        {
+          "file": "images/sigh/file_5447071.jpg"
+        },
+        {
+          "file": "images/sigh/file_5614628.jpg"
+        },
+        {
+          "file": "images/sigh/file_5687743.jpg"
+        },
+        {
+          "file": "images/sigh/s1-27.jpg"
+        },
+        {
+          "file": "images/sigh/s1-28.jpg"
+        },
+        {
+          "file": "images/sigh/s1-31.jpg"
+        },
+        {
+          "file": "images/sigh/s1-33.jpg"
+        },
+        {
+          "file": "images/sigh/s1-52.jpg"
+        },
+        {
+          "file": "images/sigh/s1-6.jpg"
+        },
+        {
+          "file": "images/sigh/s1-62.jpg"
+        },
+        {
+          "file": "images/sigh/s1-66.jpg"
+        },
+        {
+          "file": "images/sigh/s1-67.jpg"
+        },
+        {
+          "file": "images/sigh/s2-7.png"
+        },
+        {
+          "file": "images/sigh/s5-46.png"
+        }
+      ]
+    },
+    {
+      "name": "sleep",
+      "description": "涉及作息场景（熬夜/疲劳/休息建议）",
+      "images": [
+        {
+          "file": "images/sleep/1739433751_1.jpg"
+        },
+        {
+          "file": "images/sleep/1739434473_1.jpg"
+        },
+        {
+          "file": "images/sleep/aa6132e6928187d453db78e4bd5f565a.jpg"
+        },
+        {
+          "file": "images/sleep/file_5370111.jpg"
+        },
+        {
+          "file": "images/sleep/file_5447186.jpg"
+        },
+        {
+          "file": "images/sleep/file_5572697.jpg"
+        },
+        {
+          "file": "images/sleep/file_5600493.jpg"
+        },
+        {
+          "file": "images/sleep/file_5687748.jpg"
+        }
+      ]
+    },
+    {
+      "name": "surprised",
+      "description": "响应超出预期的信息（重大发现/意外转折）注意：轻微惊讶慎用",
+      "images": [
+        {
+          "file": "images/surprised/1739433304_1.jpg"
+        },
+        {
+          "file": "images/surprised/1739433356_1.jpg"
+        },
+        {
+          "file": "images/surprised/1739433503_1.jpg"
+        },
+        {
+          "file": "images/surprised/1739433614_1.png"
+        },
+        {
+          "file": "images/surprised/1739433795_1.jpg"
+        },
+        {
+          "file": "images/surprised/1739434083_1.jpg"
+        },
+        {
+          "file": "images/surprised/1739434357_1.jpg"
+        },
+        {
+          "file": "images/surprised/1739434401_1.jpg"
+        },
+        {
+          "file": "images/surprised/1739434719_1.jpg"
+        },
+        {
+          "file": "images/surprised/1739434830_1.jpg"
+        },
+        {
+          "file": "images/surprised/AzurLane39.gif"
+        },
+        {
+          "file": "images/surprised/file_5447067.jpg"
+        },
+        {
+          "file": "images/surprised/file_5447167.jpg"
+        },
+        {
+          "file": "images/surprised/file_5603918.jpg"
+        },
+        {
+          "file": "images/surprised/file_5614753.jpg"
+        },
+        {
+          "file": "images/surprised/file_5685263.jpg"
+        },
+        {
+          "file": "images/surprised/file_5685471.jpg"
+        },
+        {
+          "file": "images/surprised/file_5685732.jpg"
+        },
+        {
+          "file": "images/surprised/s1-78.jpg"
+        },
+        {
+          "file": "images/surprised/s2-46.png"
+        },
+        {
+          "file": "images/surprised/s2-50.png"
+        },
+        {
+          "file": "images/surprised/s2-52.png"
+        },
+        {
+          "file": "images/surprised/s2-65.png"
+        },
+        {
+          "file": "images/surprised/s2-80.png"
+        },
+        {
+          "file": "images/surprised/s3-21.png"
+        },
+        {
+          "file": "images/surprised/s3-6.png"
+        },
+        {
+          "file": "images/surprised/s5-48.png"
+        },
+        {
+          "file": "images/surprised/s5-58.png"
+        }
+      ]
+    },
+    {
+      "name": "work",
+      "description": "工作流程相关场景（任务分配/进度汇报）",
+      "images": [
+        {
+          "file": "images/work/6cbd639997ed76fb3830e1a3a56c56f5.jpg"
+        }
+      ]
+    }
+  ]
+}

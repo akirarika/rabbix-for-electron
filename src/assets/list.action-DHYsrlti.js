@@ -1,0 +1,24 @@
+import { $ as tryPromise, U as result, b as mutable, l as String$1, n as ArraySchema, r as Boolean, u as Struct } from "./Schema-AFBGdvft.js";
+import { i as defineParams, r as defineResults } from "./milkio-BSOtZcOS.js";
+import { m as getPersonaSkillList } from "./box-host-O3lhBx0s.js";
+//#region app/modules/box/host/skills/list.action.ts
+var Meta = {};
+var Params = defineParams({});
+var Results = defineResults({ skills: mutable(ArraySchema(Struct({
+	name: String$1,
+	description: String$1,
+	modelInvocable: Boolean,
+	userInvocable: Boolean
+}))) });
+function* handler(context, _params) {
+	const outcome = yield* tryPromise({
+		try: () => getPersonaSkillList(),
+		catch: (error) => error
+	}).pipe(result);
+	if (outcome._tag === "Failure") return yield* context.fail("BOX_NOT_READY", { reason: outcome.failure instanceof Error ? outcome.failure.message : String(outcome.failure) });
+	return outcome.success;
+}
+//#endregion
+export { Meta, Params, Results, handler };
+
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoibGlzdC5hY3Rpb24tREhZc3JsdGkuanMiLCJuYW1lcyI6W10sInNvdXJjZXMiOlsiLi4vLi4vYXBwL21vZHVsZXMvYm94L2hvc3Qvc2tpbGxzL2xpc3QuYWN0aW9uLnRzIl0sInNvdXJjZXNDb250ZW50IjpbImltcG9ydCB0eXBlIHsgTWlsa2lvTWV0YSB9IGZyb20gJy4uLy4uLy4uLy4uLy4uLy5taWxraW8vZGVjbGFyZXMudHMnO1xuaW1wb3J0IHR5cGUgeyAkY29udGV4dCB9IGZyb20gJ21pbGtpbyc7XG5pbXBvcnQgeyBFZmZlY3QsIFNjaGVtYSwgZGVmaW5lUGFyYW1zLCBkZWZpbmVSZXN1bHRzLCB0eXBlIFBhcmFtc09mIH0gZnJvbSAnbWlsa2lvJztcbmltcG9ydCB7IGdldFBlcnNvbmFTa2lsbExpc3QgfSBmcm9tICcuLi8uLi8uLi8uLi91dGlscy9ib3gtaG9zdC50cyc7XG5cbmV4cG9ydCBjb25zdCBNZXRhOiBNaWxraW9NZXRhID0ge307XG5cbmV4cG9ydCBjb25zdCBQYXJhbXMgPSBkZWZpbmVQYXJhbXMoe30pO1xuXG5leHBvcnQgY29uc3QgUmVzdWx0cyA9IGRlZmluZVJlc3VsdHMoe1xuICBza2lsbHM6IFNjaGVtYS5tdXRhYmxlKFNjaGVtYS5BcnJheShTY2hlbWEuU3RydWN0KHtcbiAgICBuYW1lOiBTY2hlbWEuU3RyaW5nLFxuICAgIGRlc2NyaXB0aW9uOiBTY2hlbWEuU3RyaW5nLFxuICAgIG1vZGVsSW52b2NhYmxlOiBTY2hlbWEuQm9vbGVhbixcbiAgICB1c2VySW52b2NhYmxlOiBTY2hlbWEuQm9vbGVhbixcbiAgfSkpKSxcbn0pO1xuXG5leHBvcnQgZnVuY3Rpb24qIGhhbmRsZXIoY29udGV4dDogJGNvbnRleHQsIF9wYXJhbXM6IFBhcmFtc09mPHR5cGVvZiBQYXJhbXM+KSB7XG4gIGNvbnN0IG91dGNvbWUgPSB5aWVsZCogRWZmZWN0LnRyeVByb21pc2Uoe1xuICAgIHRyeTogKCkgPT4gZ2V0UGVyc29uYVNraWxsTGlzdCgpLFxuICAgIGNhdGNoOiAoZXJyb3IpID0+IGVycm9yLFxuICB9KS5waXBlKEVmZmVjdC5yZXN1bHQpO1xuXG4gIGlmIChvdXRjb21lLl90YWcgPT09ICdGYWlsdXJlJykge1xuICAgIHJldHVybiB5aWVsZCogY29udGV4dC5mYWlsKCdCT1hfTk9UX1JFQURZJywge1xuICAgICAgcmVhc29uOiBvdXRjb21lLmZhaWx1cmUgaW5zdGFuY2VvZiBFcnJvciA/IG91dGNvbWUuZmFpbHVyZS5tZXNzYWdlIDogU3RyaW5nKG91dGNvbWUuZmFpbHVyZSksXG4gICAgfSk7XG4gIH1cbiAgcmV0dXJuIG91dGNvbWUuc3VjY2Vzcztcbn1cbiJdLCJtYXBwaW5ncyI6Ijs7OztBQUtBLElBQWEsT0FBbUIsQ0FBQztBQUVqQyxJQUFhLFNBQVMsYUFBYSxDQUFDLENBQUM7QUFFckMsSUFBYSxVQUFVLGNBQWMsRUFDbkMsUUFBUSxRQUFlLFlBQWEsT0FBYztDQUNoRCxNQUFNO0NBQ04sYUFBYTtDQUNiLGdCQUFnQjtDQUNoQixlQUFlO0FBQ2pCLENBQUMsQ0FBQyxDQUFDLEVBQ0wsQ0FBQztBQUVELFVBQWlCLFFBQVEsU0FBbUIsU0FBa0M7Q0FDNUUsTUFBTSxVQUFVLE9BQU8sV0FBa0I7RUFDdkMsV0FBVyxvQkFBb0I7RUFDL0IsUUFBUSxVQUFVO0NBQ3BCLENBQUMsQ0FBQyxDQUFDLEtBQUssTUFBYTtDQUVyQixJQUFJLFFBQVEsU0FBUyxXQUNuQixPQUFPLE9BQU8sUUFBUSxLQUFLLGlCQUFpQixFQUMxQyxRQUFRLFFBQVEsbUJBQW1CLFFBQVEsUUFBUSxRQUFRLFVBQVUsT0FBTyxRQUFRLE9BQU8sRUFDN0YsQ0FBQztDQUVILE9BQU8sUUFBUTtBQUNqQiJ9

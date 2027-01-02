@@ -1,0 +1,3 @@
+import{a as e}from"./registry-BnkxZBCw.js";const t={blocks:[],text:``,attachments:[]};function n(e){return typeof e==`string`?e:``}function r(e){return Array.isArray(e)?e:[]}function i(e){return typeof e!=`object`||!e||Array.isArray(e)?null:e}function a(e){let t=[];for(let n of e)t.push(n.text);return t.join(`
+`)}function o(e){return e.filter(e=>e.trim()!==``).join(`
+`)}function s(n,r){let i=e(n);return i===null?t:i.extractText(r)}export{r as a,o as i,s as n,i as o,a as r,n as s,t};

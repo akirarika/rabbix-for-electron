@@ -1,0 +1,1 @@
+let e=null;function t(){if(!e)throw Error(`World not initialized. Call setWorld first.`);return e}function n(t){e=t}export{t as n,n as t};

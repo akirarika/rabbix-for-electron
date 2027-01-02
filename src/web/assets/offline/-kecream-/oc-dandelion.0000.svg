@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <symbol id="oc-dandelion" viewBox="0 0 24 24">
+    <defs>
+      <filter id="oc-dandelion-shadow" x="-60%" y="-60%" width="220%" height="220%">
+        <feGaussianBlur stdDeviation="1.1" />
+      </filter>
+      <linearGradient id="oc-dandelion-face" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#bbdf93" />
+        <stop offset="0.55" stop-color="#8bc34a" />
+        <stop offset="1" stop-color="#679c31" />
+      </linearGradient>
+      <linearGradient id="oc-dandelion-sheen" x1="0" y1="0" x2="0.35" y2="1">
+        <stop offset="0" stop-color="#ffffff" stop-opacity="0.65" />
+        <stop offset="0.42" stop-color="#ffffff" stop-opacity="0.14" />
+        <stop offset="0.62" stop-color="#ffffff" stop-opacity="0" />
+      </linearGradient>
+      <linearGradient id="oc-dandelion-depth" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0.72" stop-color="#2f5a1c" stop-opacity="0" />
+        <stop offset="1" stop-color="#203f12" stop-opacity="0.4" />
+      </linearGradient>
+      <radialGradient id="oc-dandelion-petal" cx="0.5" cy="0.25" r="1">
+        <stop offset="0" stop-color="#fff6c2" />
+        <stop offset="0.6" stop-color="#f9e266" />
+        <stop offset="1" stop-color="#e9c73c" />
+      </radialGradient>
+      <radialGradient id="oc-dandelion-petal-inner" cx="0.5" cy="0.25" r="1">
+        <stop offset="0" stop-color="#ffef9e" />
+        <stop offset="0.7" stop-color="#f9d54e" />
+        <stop offset="1" stop-color="#eec33a" />
+      </radialGradient>
+      <radialGradient id="oc-dandelion-core" cx="0.4" cy="0.35" r="0.9">
+        <stop offset="0" stop-color="#ffe079" />
+        <stop offset="0.6" stop-color="#f0bb2e" />
+        <stop offset="1" stop-color="#cf9506" />
+      </radialGradient>
+      <clipPath id="oc-dandelion-clip">
+        <rect x="3.5" y="5.5" width="17" height="13.5" rx="3" />
+      </clipPath>
+    </defs>
+    <g transform="rotate(30 12 12)">
+      <ellipse cx="12" cy="20.4" rx="9.5" ry="2.4" fill="rgba(0,0,0,0.3)" filter="url(#oc-dandelion-shadow)" />
+      <rect x="3.5" y="5.5" width="17" height="13.5" rx="3" fill="#376d24" transform="translate(0 1.8)" />
+      <rect x="3.5" y="5.5" width="17" height="13.5" rx="3" fill="url(#oc-dandelion-face)" />
+      <g clip-path="url(#oc-dandelion-clip)">
+        <rect x="3.5" y="5.5" width="17" height="13.5" fill="url(#oc-dandelion-sheen)" />
+        <rect x="3.5" y="5.5" width="17" height="13.5" fill="url(#oc-dandelion-depth)" />
+        <rect x="3.5" y="5.5" width="17" height="13.5" rx="3" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="0.6" />
+      </g>
+      <g transform="translate(12 12) scale(0.62)">
+        <!-- 外层 16 片细长花瓣 -->
+        <g fill="url(#oc-dandelion-petal)" stroke="#d8b32e" stroke-width="0.35" stroke-linejoin="round">
+          <ellipse cx="0" cy="-6" rx="1.1" ry="6.4" />
+          <ellipse cx="0" cy="-6" rx="1.1" ry="6.4" transform="rotate(22.5)" />
+          <ellipse cx="0" cy="-6" rx="1.1" ry="6.4" transform="rotate(45)" />
+          <ellipse cx="0" cy="-6" rx="1.1" ry="6.4" transform="rotate(67.5)" />
+          <ellipse cx="0" cy="-6" rx="1.1" ry="6.4" transform="rotate(90)" />
+          <ellipse cx="0" cy="-6" rx="1.1" ry="6.4" transform="rotate(112.5)" />
+          <ellipse cx="0" cy="-6" rx="1.1" ry="6.4" transform="rotate(135)" />
+          <ellipse cx="0" cy="-6" rx="1.1" ry="6.4" transform="rotate(157.5)" />
+          <ellipse cx="0" cy="-6" rx="1.1" ry="6.4" transform="rotate(180)" />
+          <ellipse cx="0" cy="-6" rx="1.1" ry="6.4" transform="rotate(202.5)" />
+          <ellipse cx="0" cy="-6" rx="1.1" ry="6.4" transform="rotate(225)" />
+          <ellipse cx="0" cy="-6" rx="1.1" ry="6.4" transform="rotate(247.5)" />
+          <ellipse cx="0" cy="-6" rx="1.1" ry="6.4" transform="rotate(270)" />
+          <ellipse cx="0" cy="-6" rx="1.1" ry="6.4" transform="rotate(292.5)" />
+          <ellipse cx="0" cy="-6" rx="1.1" ry="6.4" transform="rotate(315)" />
+          <ellipse cx="0" cy="-6" rx="1.1" ry="6.4" transform="rotate(337.5)" />
+        </g>
+        <!-- 内层 8 片更亮交错花瓣 -->
+        <g fill="url(#oc-dandelion-petal-inner)" stroke="#e5c53a" stroke-width="0.3" stroke-linejoin="round">
+          <ellipse cx="0" cy="-3.6" rx="1" ry="4" />
+          <ellipse cx="0" cy="-3.6" rx="1" ry="4" transform="rotate(45)" />
+          <ellipse cx="0" cy="-3.6" rx="1" ry="4" transform="rotate(90)" />
+          <ellipse cx="0" cy="-3.6" rx="1" ry="4" transform="rotate(135)" />
+          <ellipse cx="0" cy="-3.6" rx="1" ry="4" transform="rotate(180)" />
+          <ellipse cx="0" cy="-3.6" rx="1" ry="4" transform="rotate(225)" />
+          <ellipse cx="0" cy="-3.6" rx="1" ry="4" transform="rotate(270)" />
+          <ellipse cx="0" cy="-3.6" rx="1" ry="4" transform="rotate(315)" />
+        </g>
+        <!-- 金黄花蕊簇 -->
+        <circle r="2.4" fill="url(#oc-dandelion-core)" stroke="#c8940a" stroke-width="0.8" />
+        <g fill="url(#oc-dandelion-core)" stroke="#c8940a" stroke-width="0.4">
+          <circle cx="0" cy="-2.4" r="0.9" />
+          <circle cx="2.1" cy="1.2" r="0.9" />
+          <circle cx="-2.1" cy="1.2" r="0.9" />
+        </g>
+      </g>
+    </g>
+  </symbol>
+</svg>

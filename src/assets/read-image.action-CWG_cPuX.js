@@ -1,0 +1,24 @@
+import { $ as tryPromise, U as result, l as String$1, s as Number } from "./Schema-AFBGdvft.js";
+import { i as defineParams, r as defineResults } from "./milkio-BSOtZcOS.js";
+import { k as readMemeImage } from "./box-host-O3lhBx0s.js";
+//#region app/modules/box/host/memes/read-image.action.ts
+var Meta = {};
+var Params = defineParams({ memeId: String$1 });
+var Results = defineResults({
+	base64: String$1,
+	mediaType: String$1,
+	bytes: Number
+});
+/** 服务器中转模式下读取表情包原图字节，供宿主 embed 上传对象存储后返回给查看端 */
+function* handler(context, params) {
+	const outcome = yield* tryPromise({
+		try: async () => readMemeImage(params.memeId),
+		catch: (error) => error
+	}).pipe(result);
+	if (outcome._tag === "Failure") return yield* context.fail("BOX_MEME_PACK_FAILED", { message: outcome.failure instanceof Error ? outcome.failure.message : String(outcome.failure) });
+	return outcome.success;
+}
+//#endregion
+export { Meta, Params, Results, handler };
+
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoicmVhZC1pbWFnZS5hY3Rpb24tQ1dHX2NQdVguanMiLCJuYW1lcyI6W10sInNvdXJjZXMiOlsiLi4vLi4vYXBwL21vZHVsZXMvYm94L2hvc3QvbWVtZXMvcmVhZC1pbWFnZS5hY3Rpb24udHMiXSwic291cmNlc0NvbnRlbnQiOlsiaW1wb3J0IHR5cGUgeyBNaWxraW9NZXRhIH0gZnJvbSAnLi4vLi4vLi4vLi4vLi4vLm1pbGtpby9kZWNsYXJlcy50cyc7XG5pbXBvcnQgdHlwZSB7ICRjb250ZXh0IH0gZnJvbSAnbWlsa2lvJztcbmltcG9ydCB7IEVmZmVjdCwgU2NoZW1hLCBkZWZpbmVQYXJhbXMsIGRlZmluZVJlc3VsdHMsIHR5cGUgUGFyYW1zT2YgfSBmcm9tICdtaWxraW8nO1xuaW1wb3J0IHsgcmVhZE1lbWVJbWFnZSB9IGZyb20gJy4uLy4uLy4uLy4uL3V0aWxzL2JveC1ob3N0LnRzJztcblxuZXhwb3J0IGNvbnN0IE1ldGE6IE1pbGtpb01ldGEgPSB7fTtcblxuZXhwb3J0IGNvbnN0IFBhcmFtcyA9IGRlZmluZVBhcmFtcyh7XG4gIG1lbWVJZDogU2NoZW1hLlN0cmluZyxcbn0pO1xuXG5leHBvcnQgY29uc3QgUmVzdWx0cyA9IGRlZmluZVJlc3VsdHMoe1xuICBiYXNlNjQ6IFNjaGVtYS5TdHJpbmcsXG4gIG1lZGlhVHlwZTogU2NoZW1hLlN0cmluZyxcbiAgYnl0ZXM6IFNjaGVtYS5OdW1iZXIsXG59KTtcblxuLyoqIOacjeWKoeWZqOS4rei9rOaooeW8j+S4i+ivu+WPluihqOaDheWMheWOn+WbvuWtl+iKgu+8jOS+m+Wuv+S4uyBlbWJlZCDkuIrkvKDlr7nosaHlrZjlgqjlkI7ov5Tlm57nu5nmn6XnnIvnq68gKi9cbmV4cG9ydCBmdW5jdGlvbiogaGFuZGxlcihjb250ZXh0OiAkY29udGV4dCwgcGFyYW1zOiBQYXJhbXNPZjx0eXBlb2YgUGFyYW1zPikge1xuICBjb25zdCBvdXRjb21lID0geWllbGQqIEVmZmVjdC50cnlQcm9taXNlKHtcbiAgICB0cnk6IGFzeW5jICgpID0+IHJlYWRNZW1lSW1hZ2UocGFyYW1zLm1lbWVJZCksXG4gICAgY2F0Y2g6IChlcnJvcikgPT4gZXJyb3IsXG4gIH0pLnBpcGUoRWZmZWN0LnJlc3VsdCk7XG4gIGlmIChvdXRjb21lLl90YWcgPT09ICdGYWlsdXJlJykge1xuICAgIHJldHVybiB5aWVsZCogY29udGV4dC5mYWlsKCdCT1hfTUVNRV9QQUNLX0ZBSUxFRCcsIHtcbiAgICAgIG1lc3NhZ2U6IG91dGNvbWUuZmFpbHVyZSBpbnN0YW5jZW9mIEVycm9yID8gb3V0Y29tZS5mYWlsdXJlLm1lc3NhZ2UgOiBTdHJpbmcob3V0Y29tZS5mYWlsdXJlKSxcbiAgICB9KTtcbiAgfVxuICByZXR1cm4gb3V0Y29tZS5zdWNjZXNzO1xufVxuIl0sIm1hcHBpbmdzIjoiOzs7O0FBS0EsSUFBYSxPQUFtQixDQUFDO0FBRWpDLElBQWEsU0FBUyxhQUFhLEVBQ2pDLFFBQVEsU0FDVixDQUFDO0FBRUQsSUFBYSxVQUFVLGNBQWM7Q0FDbkMsUUFBUTtDQUNSLFdBQVc7Q0FDWCxPQUFPO0FBQ1QsQ0FBQzs7QUFHRCxVQUFpQixRQUFRLFNBQW1CLFFBQWlDO0NBQzNFLE1BQU0sVUFBVSxPQUFPLFdBQWtCO0VBQ3ZDLEtBQUssWUFBWSxjQUFjLE9BQU8sTUFBTTtFQUM1QyxRQUFRLFVBQVU7Q0FDcEIsQ0FBQyxDQUFDLENBQUMsS0FBSyxNQUFhO0NBQ3JCLElBQUksUUFBUSxTQUFTLFdBQ25CLE9BQU8sT0FBTyxRQUFRLEtBQUssd0JBQXdCLEVBQ2pELFNBQVMsUUFBUSxtQkFBbUIsUUFBUSxRQUFRLFFBQVEsVUFBVSxPQUFPLFFBQVEsT0FBTyxFQUM5RixDQUFDO0NBRUgsT0FBTyxRQUFRO0FBQ2pCIn0=

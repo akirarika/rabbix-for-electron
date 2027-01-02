@@ -1,0 +1,1 @@
+import{t as e}from"./akira-db-Cq1dK_Os.js";const t=e(`AppLoginUser`,{encryption:!0});export{t};

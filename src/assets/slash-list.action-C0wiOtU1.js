@@ -1,0 +1,29 @@
+import { $ as tryPromise, U as result, b as mutable, l as String$1, n as ArraySchema, r as Boolean, u as Struct, x as optional } from "./Schema-AFBGdvft.js";
+import { i as defineParams, r as defineResults } from "./milkio-BSOtZcOS.js";
+import { v as getSlashList } from "./box-host-O3lhBx0s.js";
+//#region app/modules/box/host/chat/slash-list.action.ts
+var Meta = {};
+var Params = defineParams({ userId: optional(String$1) });
+var Results = defineResults({
+	commands: mutable(ArraySchema(Struct({
+		name: String$1,
+		description: String$1
+	}))),
+	skills: mutable(ArraySchema(Struct({
+		name: String$1,
+		description: String$1,
+		modelInvocable: Boolean
+	})))
+});
+function* handler(context, params) {
+	const outcome = yield* tryPromise({
+		try: () => getSlashList(params.userId ?? ""),
+		catch: (error) => error
+	}).pipe(result);
+	if (outcome._tag === "Failure") return yield* context.fail("BOX_NOT_READY", { reason: outcome.failure instanceof Error ? outcome.failure.message : String(outcome.failure) });
+	return outcome.success;
+}
+//#endregion
+export { Meta, Params, Results, handler };
+
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoic2xhc2gtbGlzdC5hY3Rpb24tQzB3aU90VTEuanMiLCJuYW1lcyI6W10sInNvdXJjZXMiOlsiLi4vLi4vYXBwL21vZHVsZXMvYm94L2hvc3QvY2hhdC9zbGFzaC1saXN0LmFjdGlvbi50cyJdLCJzb3VyY2VzQ29udGVudCI6WyJpbXBvcnQgdHlwZSB7IE1pbGtpb01ldGEgfSBmcm9tICcuLi8uLi8uLi8uLi8uLi8ubWlsa2lvL2RlY2xhcmVzLnRzJztcbmltcG9ydCB0eXBlIHsgJGNvbnRleHQgfSBmcm9tICdtaWxraW8nO1xuaW1wb3J0IHsgRWZmZWN0LCBTY2hlbWEsIGRlZmluZVBhcmFtcywgZGVmaW5lUmVzdWx0cywgdHlwZSBQYXJhbXNPZiB9IGZyb20gJ21pbGtpbyc7XG5pbXBvcnQgeyBnZXRTbGFzaExpc3QgfSBmcm9tICcuLi8uLi8uLi8uLi91dGlscy9ib3gtaG9zdC50cyc7XG5cbmV4cG9ydCBjb25zdCBNZXRhOiBNaWxraW9NZXRhID0ge307XG5cbmV4cG9ydCBjb25zdCBQYXJhbXMgPSBkZWZpbmVQYXJhbXMoe1xuICB1c2VySWQ6IFNjaGVtYS5vcHRpb25hbChTY2hlbWEuU3RyaW5nKSxcbn0pO1xuXG5leHBvcnQgY29uc3QgUmVzdWx0cyA9IGRlZmluZVJlc3VsdHMoe1xuICBjb21tYW5kczogU2NoZW1hLm11dGFibGUoU2NoZW1hLkFycmF5KFNjaGVtYS5TdHJ1Y3Qoe1xuICAgIG5hbWU6IFNjaGVtYS5TdHJpbmcsXG4gICAgZGVzY3JpcHRpb246IFNjaGVtYS5TdHJpbmcsXG4gIH0pKSksXG4gIHNraWxsczogU2NoZW1hLm11dGFibGUoU2NoZW1hLkFycmF5KFNjaGVtYS5TdHJ1Y3Qoe1xuICAgIG5hbWU6IFNjaGVtYS5TdHJpbmcsXG4gICAgZGVzY3JpcHRpb246IFNjaGVtYS5TdHJpbmcsXG4gICAgbW9kZWxJbnZvY2FibGU6IFNjaGVtYS5Cb29sZWFuLFxuICB9KSkpLFxufSk7XG5cbmV4cG9ydCBmdW5jdGlvbiogaGFuZGxlcihjb250ZXh0OiAkY29udGV4dCwgcGFyYW1zOiBQYXJhbXNPZjx0eXBlb2YgUGFyYW1zPikge1xuICBjb25zdCBvdXRjb21lID0geWllbGQqIEVmZmVjdC50cnlQcm9taXNlKHtcbiAgICB0cnk6ICgpID0+IGdldFNsYXNoTGlzdChwYXJhbXMudXNlcklkID8/ICcnKSxcbiAgICBjYXRjaDogKGVycm9yKSA9PiBlcnJvcixcbiAgfSkucGlwZShFZmZlY3QucmVzdWx0KTtcblxuICBpZiAob3V0Y29tZS5fdGFnID09PSAnRmFpbHVyZScpIHtcbiAgICByZXR1cm4geWllbGQqIGNvbnRleHQuZmFpbCgnQk9YX05PVF9SRUFEWScsIHtcbiAgICAgIHJlYXNvbjogb3V0Y29tZS5mYWlsdXJlIGluc3RhbmNlb2YgRXJyb3IgPyBvdXRjb21lLmZhaWx1cmUubWVzc2FnZSA6IFN0cmluZyhvdXRjb21lLmZhaWx1cmUpLFxuICAgIH0pO1xuICB9XG4gIHJldHVybiBvdXRjb21lLnN1Y2Nlc3M7XG59XG4iXSwibWFwcGluZ3MiOiI7Ozs7QUFLQSxJQUFhLE9BQW1CLENBQUM7QUFFakMsSUFBYSxTQUFTLGFBQWEsRUFDakMsUUFBUSxTQUFnQixRQUFhLEVBQ3ZDLENBQUM7QUFFRCxJQUFhLFVBQVUsY0FBYztDQUNuQyxVQUFVLFFBQWUsWUFBYSxPQUFjO0VBQ2xELE1BQU07RUFDTixhQUFhO0NBQ2YsQ0FBQyxDQUFDLENBQUM7Q0FDSCxRQUFRLFFBQWUsWUFBYSxPQUFjO0VBQ2hELE1BQU07RUFDTixhQUFhO0VBQ2IsZ0JBQWdCO0NBQ2xCLENBQUMsQ0FBQyxDQUFDO0FBQ0wsQ0FBQztBQUVELFVBQWlCLFFBQVEsU0FBbUIsUUFBaUM7Q0FDM0UsTUFBTSxVQUFVLE9BQU8sV0FBa0I7RUFDdkMsV0FBVyxhQUFhLE9BQU8sVUFBVSxFQUFFO0VBQzNDLFFBQVEsVUFBVTtDQUNwQixDQUFDLENBQUMsQ0FBQyxLQUFLLE1BQWE7Q0FFckIsSUFBSSxRQUFRLFNBQVMsV0FDbkIsT0FBTyxPQUFPLFFBQVEsS0FBSyxpQkFBaUIsRUFDMUMsUUFBUSxRQUFRLG1CQUFtQixRQUFRLFFBQVEsUUFBUSxVQUFVLE9BQU8sUUFBUSxPQUFPLEVBQzdGLENBQUM7Q0FFSCxPQUFPLFFBQVE7QUFDakIifQ==

@@ -1,0 +1,1 @@
+import{a as e,i as t}from"./milkio-DdMFs90d.js";const n=e({}),r=t({});function*i(e,t){yield*e.emit(`application:page-ready`,void 0)}export{n as Params,r as Results,i as handler};

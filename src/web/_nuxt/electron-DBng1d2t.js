@@ -1,0 +1,1 @@
+import{i as e,n as t,r as n,t as r}from"./electron-Dk5znRRM.js";export{r as __initElectron,t as getDefaultElectronState,n as toElectronEmitData,e as useElectron};

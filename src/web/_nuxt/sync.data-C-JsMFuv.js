@@ -1,0 +1,1 @@
+const e=`sync`,t={STARTUP:`应用启动`,WAKE:`从休眠恢复`,SEARCH_ENABLED:`启用搜索与离线支持`,STORAGE_TIER_RESTORED:`存储空间恢复`,HOURLY:`每小时`};export{e as n,t};

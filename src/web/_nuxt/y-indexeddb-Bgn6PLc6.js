@@ -1,0 +1,1 @@
+import{t as e}from"./y-indexeddb-BFb_gr02.js";export{e as IndexeddbPersistence};

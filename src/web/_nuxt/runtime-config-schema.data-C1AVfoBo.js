@@ -1,0 +1,1 @@
+import{T as e,_ as t,b as n,f as r,u as i,x as a}from"./milkio-DdMFs90d.js";const o=a({id:n,name:n,source:n,enabled:r,fields:i(a({name:n,hasValue:r}))}),s=a({path:n,message:n}),c=a({id:n,name:n,valid:r,type:t(n),fields:i(n),fieldLabels:e,tools:i(n),init:r,description:n,issues:i(s)}),l=a({capabilityEnabled:r,localEnabled:r,runtimes:i(o),sources:i(c),states:e});export{l as t};

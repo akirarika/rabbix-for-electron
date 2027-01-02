@@ -1,0 +1,1 @@
+import{K as e,a as t,i as n,j as r,v as i}from"./milkio-DdMFs90d.js";import{n as a}from"./request-throttle-CpODsFby.js";const o={auth:!0},s=t({count:r(i)}),c=n({acquired:i});function*l(t,n){let r=Math.max(1,n.count??1);for(let t=0;t<r;t++)yield*e(()=>a());return{acquired:r}}export{o as Meta,s as Params,c as Results,l as handler};

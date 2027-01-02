@@ -1,0 +1,1 @@
+const e=1e3,t=2*1024*1024,n=`search-snapshot-sync`,r=`search-snapshot-sync-daily`,i=900*1e3;export{n as a,t as i,i as n,e as r,r as t};

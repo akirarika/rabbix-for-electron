@@ -1,0 +1,1 @@
+var e=e=>{if(typeof e!=`object`||!e)return!1;let t=e;return t.$milkioFailure!==!0||t.kind!==`fault`?!1:t.code===`NETWORK_ERROR`||t.code===`REQUEST_TIMEOUT`};export{e as t};

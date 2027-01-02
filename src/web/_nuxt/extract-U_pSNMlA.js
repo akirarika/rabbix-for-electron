@@ -1,0 +1,1 @@
+import{i as e}from"./registry-BnkxZBCw.js";import"./note-fVv6GdFf.js";function t(t,n){let r=e(t);if(r===null)throw Error(`不支持的文档类型: ${t}`);return r.extractBody(n)}export{t};

@@ -1,0 +1,1 @@
+import{A as e,K as t,a as n,b as r,f as i,i as a,u as o}from"./milkio-DdMFs90d.js";import{n as s}from"./sort.state-D73e8Bj9.js";const c={auth:!0},l=n({order:e(o(r))}),u=a({success:i});function*d(e,n){return(yield*t(()=>s(e.user?.userDevice.id??`$anonymous`))).setOrder(n.order),{success:!0}}export{c as Meta,l as Params,u as Results,d as handler};

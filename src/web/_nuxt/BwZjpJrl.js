@@ -1,0 +1,1 @@
+import{Z as e}from"./BB2Oxb_V.js";import{r as t}from"./CHc6H-Ht.js";async function n(){let n=await t(),r=e(()=>n[`app:user-device`].value?.user?.properties??[]);return{isTeamStaff:e(()=>{let e=new Date;for(let t of r.value)if(!(t.key!==`staff`&&t.key!==`admin`)&&(t.permanent||t.endTime&&new Date(t.endTime)>e))return!0;return!1})}}export{n as t};

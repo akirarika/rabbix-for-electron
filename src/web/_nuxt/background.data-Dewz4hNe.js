@@ -1,0 +1,1 @@
+const e=`extension-background`,t=`extension-background`;function n(e){return!(!e||e.disabled||e.background===null||e.backgroundEnabled!==!0)}export{e as n,n as r,t};

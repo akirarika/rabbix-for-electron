@@ -1,0 +1,15 @@
+import { V as promise } from "./Schema-AFBGdvft.js";
+import { i as defineParams, r as defineResults } from "./milkio-BSOtZcOS.js";
+import { i as getWebviewWindow } from "./electron-DQoA083K.js";
+//#region app/modules/window/minimize.action.ts
+var Meta = {};
+var Params = defineParams({});
+var Results = defineResults({});
+function* handler(context, params) {
+	(yield* promise(() => getWebviewWindow())).minimize();
+	return {};
+}
+//#endregion
+export { Meta, Params, Results, handler };
+
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoibWluaW1pemUuYWN0aW9uLTFwVnZmS1dqLmpzIiwibmFtZXMiOltdLCJzb3VyY2VzIjpbIi4uLy4uL2FwcC9tb2R1bGVzL3dpbmRvdy9taW5pbWl6ZS5hY3Rpb24udHMiXSwic291cmNlc0NvbnRlbnQiOlsiaW1wb3J0IHR5cGUgeyBNaWxraW9NZXRhIH0gZnJvbSAnLi4vLi4vLi4vLm1pbGtpby9kZWNsYXJlcy50cyc7XHJcbmltcG9ydCB0eXBlIHsgJGNvbnRleHQgfSBmcm9tICdtaWxraW8nO1xyXG5pbXBvcnQgeyBnZXRXZWJ2aWV3V2luZG93IH0gZnJvbSAnLi4vLi4vdXRpbHMvZWxlY3Ryb24udHMnO1xyXG5pbXBvcnQgeyBFZmZlY3QsIFNjaGVtYSwgZGVmaW5lUmVzdWx0cywgZGVmaW5lUGFyYW1zLCB0eXBlIFBhcmFtc09mIH0gZnJvbSBcIm1pbGtpb1wiO1xyXG5cclxuZXhwb3J0IGNvbnN0IE1ldGE6IE1pbGtpb01ldGEgPSB7fTtcclxuXHJcbmV4cG9ydCBjb25zdCBQYXJhbXMgPSBkZWZpbmVQYXJhbXMoe30pO1xyXG5cclxuZXhwb3J0IGNvbnN0IFJlc3VsdHMgPSBkZWZpbmVSZXN1bHRzKHt9KTtcclxuXHJcbmV4cG9ydCBmdW5jdGlvbiogaGFuZGxlcihjb250ZXh0OiAkY29udGV4dCwgcGFyYW1zOiBQYXJhbXNPZjx0eXBlb2YgUGFyYW1zPikge1xyXG4gIGNvbnN0IHdlYnZpZXcgPSB5aWVsZCogRWZmZWN0LnByb21pc2UoKCkgPT4gZ2V0V2Vidmlld1dpbmRvdygpKTtcclxuICB3ZWJ2aWV3Lm1pbmltaXplKCk7XHJcblxyXG4gIHJldHVybiB7fTtcclxufVxyXG4iXSwibWFwcGluZ3MiOiI7Ozs7QUFLQSxJQUFhLE9BQW1CLENBQUM7QUFFakMsSUFBYSxTQUFTLGFBQWEsQ0FBQyxDQUFDO0FBRXJDLElBQWEsVUFBVSxjQUFjLENBQUMsQ0FBQztBQUV2QyxVQUFpQixRQUFRLFNBQW1CLFFBQWlDO0NBRTNFLENBQUEsT0FEdUIsY0FBcUIsaUJBQWlCLENBQUMsRUFBQSxDQUN0RCxTQUFTO0NBRWpCLE9BQU8sQ0FBQztBQUNWIn0=

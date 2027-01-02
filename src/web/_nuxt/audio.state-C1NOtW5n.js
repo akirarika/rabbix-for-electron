@@ -1,0 +1,1 @@
+import{t as e}from"./akira-db-Cq1dK_Os.js";const t=e(`kecream-audio`,{encryption:!1}),n=new Map;async function r(e){return{voice:null,music:null,whiteNoise:null,soundEffect:null,db:await t(e)}}function i(e){if(n.has(e))return n.get(e);let t=r(e);return n.set(e,t),t}export{i as t};

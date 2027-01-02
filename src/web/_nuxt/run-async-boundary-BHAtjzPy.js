@@ -1,0 +1,1 @@
+import{Ot as e,Y as t,at as n,nt as r,rt as i}from"./milkio-DdMFs90d.js";async function a(a,o){let s=await t(a);if(i(s))return s.value;o(s.cause);let c=r(s);throw e(c)?c.value:n(s.cause)}export{a as t};

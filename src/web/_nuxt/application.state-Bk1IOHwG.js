@@ -1,0 +1,1 @@
+function e(e,t){return t}const t=e(void 0,1800*1e3),n=e(void 0,60*1e3),r=new Map;async function i(){return{userActivity:{isUsing:!0,isForeground:!0,isVisible:!0,sleepReason:null,lastSignalAt:Date.now(),idleTimeoutMs:t,backgroundIdleTimeoutMs:n,tabs:new Map},electronWindow:null}}function a(){if(r.has(`$`))return r.get(`$`);let e=i();return r.set(`$`,e),e}export{a as t};

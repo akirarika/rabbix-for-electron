@@ -1,0 +1,36 @@
+import { $ as tryPromise, U as result, a as Literals, b as mutable, l as String$1, n as ArraySchema, s as Number, u as Struct, v as isMaxLength, x as optional, y as isMinLength } from "./Schema-AFBGdvft.js";
+import { i as defineParams, r as defineResults } from "./milkio-BSOtZcOS.js";
+import { g as getSessionRecords } from "./box-host-O3lhBx0s.js";
+//#region app/modules/box/host/sessions/records.action.ts
+var Meta = {};
+var Params = defineParams({
+	userId: optional(String$1),
+	scope: optional(Literals(["own", "all"])),
+	sessionId: String$1.check(isMinLength(1)).check(isMaxLength(128))
+});
+var Results = defineResults({ records: mutable(ArraySchema(Struct({
+	seq: Number,
+	time: Number,
+	type: String$1,
+	summary: String$1,
+	detail: String$1
+}))) });
+function* handler(context, params) {
+	const outcome = yield* tryPromise({
+		try: () => getSessionRecords({
+			sessionId: params.sessionId,
+			userId: params.userId,
+			scope: params.scope
+		}),
+		catch: (error) => error
+	}).pipe(result);
+	if (outcome._tag === "Failure") return yield* context.fail("BOX_SESSION_READ_FAILED", {
+		sessionId: params.sessionId,
+		message: outcome.failure instanceof Error ? outcome.failure.message : String(outcome.failure)
+	});
+	return outcome.success;
+}
+//#endregion
+export { Meta, Params, Results, handler };
+
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoicmVjb3Jkcy5hY3Rpb24tQ2hNX1NEeUsuanMiLCJuYW1lcyI6W10sInNvdXJjZXMiOlsiLi4vLi4vYXBwL21vZHVsZXMvYm94L2hvc3Qvc2Vzc2lvbnMvcmVjb3Jkcy5hY3Rpb24udHMiXSwic291cmNlc0NvbnRlbnQiOlsiaW1wb3J0IHR5cGUgeyBNaWxraW9NZXRhIH0gZnJvbSAnLi4vLi4vLi4vLi4vLi4vLm1pbGtpby9kZWNsYXJlcy50cyc7XG5pbXBvcnQgdHlwZSB7ICRjb250ZXh0IH0gZnJvbSAnbWlsa2lvJztcbmltcG9ydCB7IEVmZmVjdCwgU2NoZW1hLCBkZWZpbmVQYXJhbXMsIGRlZmluZVJlc3VsdHMsIHR5cGUgUGFyYW1zT2YgfSBmcm9tICdtaWxraW8nO1xuaW1wb3J0IHsgZ2V0U2Vzc2lvblJlY29yZHMgfSBmcm9tICcuLi8uLi8uLi8uLi91dGlscy9ib3gtaG9zdC50cyc7XG5cbmV4cG9ydCBjb25zdCBNZXRhOiBNaWxraW9NZXRhID0ge307XG5cbmV4cG9ydCBjb25zdCBQYXJhbXMgPSBkZWZpbmVQYXJhbXMoe1xuICB1c2VySWQ6IFNjaGVtYS5vcHRpb25hbChTY2hlbWEuU3RyaW5nKSxcbiAgc2NvcGU6IFNjaGVtYS5vcHRpb25hbChTY2hlbWEuTGl0ZXJhbHMoWydvd24nLCAnYWxsJ10pKSxcbiAgc2Vzc2lvbklkOiBTY2hlbWEuU3RyaW5nLmNoZWNrKFNjaGVtYS5pc01pbkxlbmd0aCgxKSkuY2hlY2soU2NoZW1hLmlzTWF4TGVuZ3RoKDEyOCkpLFxufSk7XG5cbmNvbnN0IHJlY29yZFNjaGVtYSA9IFNjaGVtYS5TdHJ1Y3Qoe1xuICBzZXE6IFNjaGVtYS5OdW1iZXIsXG4gIHRpbWU6IFNjaGVtYS5OdW1iZXIsXG4gIHR5cGU6IFNjaGVtYS5TdHJpbmcsXG4gIHN1bW1hcnk6IFNjaGVtYS5TdHJpbmcsXG4gIGRldGFpbDogU2NoZW1hLlN0cmluZyxcbn0pO1xuXG5leHBvcnQgY29uc3QgUmVzdWx0cyA9IGRlZmluZVJlc3VsdHMoe1xuICByZWNvcmRzOiBTY2hlbWEubXV0YWJsZShTY2hlbWEuQXJyYXkocmVjb3JkU2NoZW1hKSksXG59KTtcblxuZXhwb3J0IGZ1bmN0aW9uKiBoYW5kbGVyKGNvbnRleHQ6ICRjb250ZXh0LCBwYXJhbXM6IFBhcmFtc09mPHR5cGVvZiBQYXJhbXM+KSB7XG4gIGNvbnN0IG91dGNvbWUgPSB5aWVsZCogRWZmZWN0LnRyeVByb21pc2Uoe1xuICAgIHRyeTogKCkgPT4gZ2V0U2Vzc2lvblJlY29yZHMoeyBzZXNzaW9uSWQ6IHBhcmFtcy5zZXNzaW9uSWQsIHVzZXJJZDogcGFyYW1zLnVzZXJJZCwgc2NvcGU6IHBhcmFtcy5zY29wZSB9KSxcbiAgICBjYXRjaDogKGVycm9yKSA9PiBlcnJvcixcbiAgfSkucGlwZShFZmZlY3QucmVzdWx0KTtcblxuICBpZiAob3V0Y29tZS5fdGFnID09PSAnRmFpbHVyZScpIHtcbiAgICByZXR1cm4geWllbGQqIGNvbnRleHQuZmFpbCgnQk9YX1NFU1NJT05fUkVBRF9GQUlMRUQnLCB7XG4gICAgICBzZXNzaW9uSWQ6IHBhcmFtcy5zZXNzaW9uSWQsXG4gICAgICBtZXNzYWdlOiBvdXRjb21lLmZhaWx1cmUgaW5zdGFuY2VvZiBFcnJvciA/IG91dGNvbWUuZmFpbHVyZS5tZXNzYWdlIDogU3RyaW5nKG91dGNvbWUuZmFpbHVyZSksXG4gICAgfSk7XG4gIH1cbiAgcmV0dXJuIG91dGNvbWUuc3VjY2Vzcztcbn1cbiJdLCJtYXBwaW5ncyI6Ijs7OztBQUtBLElBQWEsT0FBbUIsQ0FBQztBQUVqQyxJQUFhLFNBQVMsYUFBYTtDQUNqQyxRQUFRLFNBQWdCLFFBQWE7Q0FDckMsT0FBTyxTQUFnQixTQUFnQixDQUFDLE9BQU8sS0FBSyxDQUFDLENBQUM7Q0FDdEQsV0FBQSxTQUF5QixNQUFNLFlBQW1CLENBQUMsQ0FBQyxDQUFDLENBQUMsTUFBTSxZQUFtQixHQUFHLENBQUM7QUFDckYsQ0FBQztBQVVELElBQWEsVUFBVSxjQUFjLEVBQ25DLFNBQVMsUUFBZSxZQVRMLE9BQWM7Q0FDakMsS0FBSztDQUNMLE1BQU07Q0FDTixNQUFNO0NBQ04sU0FBUztDQUNULFFBQVE7QUFDVixDQUd1QyxDQUFZLENBQUMsRUFDcEQsQ0FBQztBQUVELFVBQWlCLFFBQVEsU0FBbUIsUUFBaUM7Q0FDM0UsTUFBTSxVQUFVLE9BQU8sV0FBa0I7RUFDdkMsV0FBVyxrQkFBa0I7R0FBRSxXQUFXLE9BQU87R0FBVyxRQUFRLE9BQU87R0FBUSxPQUFPLE9BQU87RUFBTSxDQUFDO0VBQ3hHLFFBQVEsVUFBVTtDQUNwQixDQUFDLENBQUMsQ0FBQyxLQUFLLE1BQWE7Q0FFckIsSUFBSSxRQUFRLFNBQVMsV0FDbkIsT0FBTyxPQUFPLFFBQVEsS0FBSywyQkFBMkI7RUFDcEQsV0FBVyxPQUFPO0VBQ2xCLFNBQVMsUUFBUSxtQkFBbUIsUUFBUSxRQUFRLFFBQVEsVUFBVSxPQUFPLFFBQVEsT0FBTztDQUM5RixDQUFDO0NBRUgsT0FBTyxRQUFRO0FBQ2pCIn0=

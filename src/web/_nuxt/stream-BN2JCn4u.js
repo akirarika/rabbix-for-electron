@@ -1,0 +1,1 @@
+import{m as e,o as t,w as n,x as r}from"./milkio-DdMFs90d.js";function i(e){return{$milkioType:`stream`,frame:e.frame,timeout:e.timeout,$schema:a(e.frame)}}function a(i){if(t(i))return i;let a=i,o=Object.keys(a);if(o.length===0)return;let s=[];for(let t of o)s.push(r({type:e(t),...a[t]}));return n(s)}export{i as t};

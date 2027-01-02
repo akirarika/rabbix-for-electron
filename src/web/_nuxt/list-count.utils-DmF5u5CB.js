@@ -1,0 +1,1 @@
+import{t as e}from"./akira-db-Cq1dK_Os.js";const t=e(`kecream-space-list-count`,{encryption:!1}),n=new Map;async function r(e){return{db:await t(e)}}function i(e){if(n.has(e))return n.get(e);let t=r(e);return n.set(e,t),t}const a=e=>typeof e!=`number`||Number.isFinite(e)===!1?0:Math.min(999,Math.max(0,Math.trunc(e)));export{i as n,a as t};

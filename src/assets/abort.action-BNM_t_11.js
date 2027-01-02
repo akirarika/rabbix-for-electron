@@ -1,0 +1,15 @@
+import { l as String, r as Boolean, x as optional } from "./Schema-AFBGdvft.js";
+import { i as defineParams, r as defineResults } from "./milkio-BSOtZcOS.js";
+import { n as abortChat } from "./box-host-O3lhBx0s.js";
+//#region app/modules/box/host/chat/abort.action.ts
+var Meta = {};
+var Params = defineParams({ userId: optional(String) });
+var Results = defineResults({ ok: Boolean });
+function* handler(context, params) {
+	abortChat(params.userId ?? "");
+	return { ok: true };
+}
+//#endregion
+export { Meta, Params, Results, handler };
+
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiYWJvcnQuYWN0aW9uLUJOTV90XzExLmpzIiwibmFtZXMiOltdLCJzb3VyY2VzIjpbIi4uLy4uL2FwcC9tb2R1bGVzL2JveC9ob3N0L2NoYXQvYWJvcnQuYWN0aW9uLnRzIl0sInNvdXJjZXNDb250ZW50IjpbImltcG9ydCB0eXBlIHsgTWlsa2lvTWV0YSB9IGZyb20gJy4uLy4uLy4uLy4uLy4uLy5taWxraW8vZGVjbGFyZXMudHMnO1xuaW1wb3J0IHR5cGUgeyAkY29udGV4dCB9IGZyb20gJ21pbGtpbyc7XG5pbXBvcnQgeyBTY2hlbWEsIGRlZmluZVBhcmFtcywgZGVmaW5lUmVzdWx0cywgdHlwZSBQYXJhbXNPZiB9IGZyb20gJ21pbGtpbyc7XG5pbXBvcnQgeyBhYm9ydENoYXQgfSBmcm9tICcuLi8uLi8uLi8uLi91dGlscy9ib3gtaG9zdC50cyc7XG5cbmV4cG9ydCBjb25zdCBNZXRhOiBNaWxraW9NZXRhID0ge307XG5cbmV4cG9ydCBjb25zdCBQYXJhbXMgPSBkZWZpbmVQYXJhbXMoe1xuICB1c2VySWQ6IFNjaGVtYS5vcHRpb25hbChTY2hlbWEuU3RyaW5nKSxcbn0pO1xuXG5leHBvcnQgY29uc3QgUmVzdWx0cyA9IGRlZmluZVJlc3VsdHMoeyBvazogU2NoZW1hLkJvb2xlYW4gfSk7XG5cbmV4cG9ydCBmdW5jdGlvbiogaGFuZGxlcihjb250ZXh0OiAkY29udGV4dCwgcGFyYW1zOiBQYXJhbXNPZjx0eXBlb2YgUGFyYW1zPikge1xuICBhYm9ydENoYXQocGFyYW1zLnVzZXJJZCA/PyAnJyk7XG4gIHJldHVybiB7IG9rOiB0cnVlIH07XG59XG4iXSwibWFwcGluZ3MiOiI7Ozs7QUFLQSxJQUFhLE9BQW1CLENBQUM7QUFFakMsSUFBYSxTQUFTLGFBQWEsRUFDakMsUUFBUSxTQUFnQixNQUFhLEVBQ3ZDLENBQUM7QUFFRCxJQUFhLFVBQVUsY0FBYyxFQUFFLElBQUksUUFBZSxDQUFDO0FBRTNELFVBQWlCLFFBQVEsU0FBbUIsUUFBaUM7Q0FDM0UsVUFBVSxPQUFPLFVBQVUsRUFBRTtDQUM3QixPQUFPLEVBQUUsSUFBSSxLQUFLO0FBQ3BCIn0=

@@ -1,0 +1,1 @@
+import{n as e}from"./world-DraX7NPe.js";let t=0;const n=`${Date.now().toString(36)}-${Math.random().toString(36).slice(2,10)}`;function r(r,i){return t+=1,e().emit(`app:note-tree`,{spaceId:r,revision:t,instanceId:n,...i,eventTimestamp:Date.now()})}export{r as t};
